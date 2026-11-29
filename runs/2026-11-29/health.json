@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-11-29T11:57:02.383Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "70 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 14736 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 1037 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 14736,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/category/dahua-monitor",
+        "status": 200,
+        "ms": 704
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tecno-megabook-k15sfa-laptop",
+        "status": 200,
+        "ms": 1053
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/fandd-f3800x-5-1-bluetooth-speaker",
+        "status": 200,
+        "ms": 1025
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/mchose-jet-75-magnetic-switch-gaming-keyboard",
+        "status": 200,
+        "ms": 1277
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/philips-brt383-bikini-trimmer",
+        "status": 200,
+        "ms": 978
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/msi-mag-coreliquid-a15-360-cpu-cooler",
+        "status": 200,
+        "ms": 1059
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-bldc-super-saver-ir-ceiling-fan",
+        "status": 200,
+        "ms": 845
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oraimo-opc-tr12-smart-trimmer-2",
+        "status": 200,
+        "ms": 862
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/imiki-xplorer-scout-bt-calling-smart-watch",
+        "status": 200,
+        "ms": 905
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-wfk-3d7-gdel-xx-inverter-decs-refrigerator",
+        "status": 200,
+        "ms": 820
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/nzxt-kraken-elite-240-rgb-aio-liquid-cpu-cooler",
+        "status": 200,
+        "ms": 883
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/yes-kiddo-joy-smartwatch-special-edition",
+        "status": 200,
+        "ms": 940
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/gigabyte-mo34wqc2-gaming-monitor",
+        "status": 200,
+        "ms": 872
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/a4tech-fstyler-fb50c-plus-dual-mode-wireless-mouse",
+        "status": 200,
+        "ms": 933
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2ce12df0t-mfs-bullet-camera",
+        "status": 200,
+        "ms": 1330
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/rapoo-cf100-laptop-cooling-pad",
+        "status": 200,
+        "ms": 814
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/deepcool-ak400-digital-se-wh-cpu-cooler",
+        "status": 200,
+        "ms": 899
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/msi-mpg-b850-edge-ti-wifi-am5-atx-motherboard",
+        "status": 200,
+        "ms": 775
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/gopro-hero8-black-waterproof-action-camera",
+        "status": 200,
+        "ms": 767
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kiam-h77-induction-cooker",
+        "status": 200,
+        "ms": 1380
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/rapoo-n200-mouse",
+        "status": 200,
+        "ms": 1064
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/benq-mobiuz-ex271-gaming-monitor",
+        "status": 200,
+        "ms": 1028
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kz-gale-earphone",
+        "status": 200,
+        "ms": 954
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/huawei-watch-gt-7-pro",
+        "status": 200,
+        "ms": 1019
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/zeblaze-stratos-3-ultra-smart-watch",
+        "status": 200,
+        "ms": 967
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/wiwu-wi-wm005-duo-wireless-microphone",
+        "status": 200,
+        "ms": 1457
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/value-top-glacio-x100-rgb-air-cpu-cooler",
+        "status": 200,
+        "ms": 1432
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/viewsonic-va2708-2k-mhd-gaming-monitor",
+        "status": 200,
+        "ms": 1571
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/inphic-in6-v3-wireless-gaming-mouse",
+        "status": 200,
+        "ms": 1537
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1367g2h-liu-ip-camera",
+        "status": 200,
+        "ms": 1278
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bange-1980-urban-15-6-inch-laptop-backpack",
+        "status": 200,
+        "ms": 1352
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/esr-classic-hybrid-magnetic-case-with-flex-stand-for-iphone-18-series",
+        "status": 200,
+        "ms": 979
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dahua-lm43-f400n-monitor",
+        "status": 200,
+        "ms": 907
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/thermalright-tr-tg750w-750w-80-plus-gold-power-supply",
+        "status": 200,
+        "ms": 1235
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dahua-lm55-f400n-monitor",
+        "status": 200,
+        "ms": 941
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-rm-250-roti-maker",
+        "status": 200,
+        "ms": 922
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/plextone-g20-mark-iv-gaming-headphone",
+        "status": 200,
+        "ms": 1268
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/delonghi-ec885-coffee-maker",
+        "status": 200,
+        "ms": 799
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/fd-f7700x-4-1-multimedia-speaker",
+        "status": 200,
+        "ms": 856
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/philips-hd4920-induction-cooker",
+        "status": 200,
+        "ms": 775
+      }
+    ],
+    "avgMs": 1037
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 70
+  }
+}

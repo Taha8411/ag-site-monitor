@@ -133,5 +133,14 @@
     "seo": 100,
     "avgLoadMs": 3927,
     "brokenLinks": 0
+  },
+  {
+    "date": "2026-11-29T11:58:32.780Z",
+    "status": "FAIL",
+    "passRate": 90,
+    "perf": 40,
+    "seo": 100,
+    "avgLoadMs": 2943,
+    "brokenLinks": 0
   }
 ]
