@@ -1,30 +1,34 @@
 {
-  "generatedAt": "2026-11-30T13:39:49.496Z",
+  "generatedAt": "2026-12-01T21:04:09.772Z",
   "results": [
     {
       "path": "/",
       "report": "lighthouse/home.html",
       "scores": {
-        "performance": 44,
+        "performance": 40,
         "accessibility": 82,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 10980.29554,
-        "FCP": 2340.7271600000004,
-        "TBT": 1313.5,
-        "CLS": 0.003464089275669579,
-        "SI": 4893.069337584147
+        "LCP": 12737.025000000003,
+        "FCP": 2568.3210000000004,
+        "TBT": 1593.999999999999,
+        "CLS": 0,
+        "SI": 5601.202628751325
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1870
+          "savingsMs": 1980
         },
         {
           "title": "Reduce initial server response time",
-          "savingsMs": 779
+          "savingsMs": 1018
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
         }
       ]
     },
@@ -38,16 +42,16 @@
         "seo": 100
       },
       "metrics": {
-        "LCP": 9072.384100000003,
-        "FCP": 1694.6135,
-        "TBT": 1541.500000000001,
+        "LCP": 6307.722199999997,
+        "FCP": 1736.6321999999996,
+        "TBT": 2283.499999999998,
         "CLS": 0,
-        "SI": 1833.8041922953573
+        "SI": 1967.4139841488027
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1500
+          "savingsMs": 1350
         },
         {
           "title": "Reduce unused CSS",
@@ -59,22 +63,22 @@
       "path": "/product/apple-airtag",
       "report": "lighthouse/product_apple-airtag.html",
       "scores": {
-        "performance": 62,
+        "performance": 52,
         "accessibility": 81,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 4070.5110000000004,
-        "FCP": 1245.2944000000002,
-        "TBT": 1169.5,
+        "LCP": 5265.386400000001,
+        "FCP": 1337.2379,
+        "TBT": 1972.986249999999,
         "CLS": 0,
-        "SI": 3737.4995240879016
+        "SI": 2682.062487710913
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 300
+          "savingsMs": 900
         },
         {
           "title": "Reduce unused CSS",

@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-12-01T21:04:09.772Z",
+  "results": [
+    {
+      "path": "/",
+      "report": "lighthouse/home.html",
+      "scores": {
+        "performance": 40,
+        "accessibility": 82,
+        "best-practices": 69,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 12737.025000000003,
+        "FCP": 2568.3210000000004,
+        "TBT": 1593.999999999999,
+        "CLS": 0,
+        "SI": 5601.202628751325
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1980
+        },
+        {
+          "title": "Reduce initial server response time",
+          "savingsMs": 1018
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
+        }
+      ]
+    },
+    {
+      "path": "/category/mobile-phone",
+      "report": "lighthouse/category_mobile-phone.html",
+      "scores": {
+        "performance": 48,
+        "accessibility": 85,
+        "best-practices": 77,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 6307.722199999997,
+        "FCP": 1736.6321999999996,
+        "TBT": 2283.499999999998,
+        "CLS": 0,
+        "SI": 1967.4139841488027
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1350
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
+        }
+      ]
+    },
+    {
+      "path": "/product/apple-airtag",
+      "report": "lighthouse/product_apple-airtag.html",
+      "scores": {
+        "performance": 52,
+        "accessibility": 81,
+        "best-practices": 69,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 5265.386400000001,
+        "FCP": 1337.2379,
+        "TBT": 1972.986249999999,
+        "CLS": 0,
+        "SI": 2682.062487710913
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 900
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
+        }
+      ]
+    }
+  ]
+}
