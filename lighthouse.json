@@ -1,34 +1,30 @@
 {
-  "generatedAt": "2026-12-01T21:04:09.772Z",
+  "generatedAt": "2026-12-03T02:15:49.632Z",
   "results": [
     {
       "path": "/",
       "report": "lighthouse/home.html",
       "scores": {
-        "performance": 40,
+        "performance": 43,
         "accessibility": 82,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 12737.025000000003,
-        "FCP": 2568.3210000000004,
-        "TBT": 1593.999999999999,
+        "LCP": 6253.972280000002,
+        "FCP": 1893.4968199999998,
+        "TBT": 1742,
         "CLS": 0,
-        "SI": 5601.202628751325
+        "SI": 6790.746023916738
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1980
-        },
-        {
-          "title": "Reduce initial server response time",
-          "savingsMs": 1018
+          "savingsMs": 1250
         },
         {
           "title": "Reduce unused CSS",
-          "savingsMs": 0
+          "savingsMs": 160
         }
       ]
     },
@@ -36,26 +32,22 @@
       "path": "/category/mobile-phone",
       "report": "lighthouse/category_mobile-phone.html",
       "scores": {
-        "performance": 48,
+        "performance": 49,
         "accessibility": 85,
         "best-practices": 77,
         "seo": 100
       },
       "metrics": {
-        "LCP": 6307.722199999997,
-        "FCP": 1736.6321999999996,
-        "TBT": 2283.499999999998,
+        "LCP": 6158.8499,
+        "FCP": 1701.5540999999998,
+        "TBT": 2225.469400000001,
         "CLS": 0,
-        "SI": 1967.4139841488027
+        "SI": 1769.0553944363983
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
           "savingsMs": 1350
-        },
-        {
-          "title": "Reduce unused CSS",
-          "savingsMs": 150
         }
       ]
     },
@@ -63,17 +55,17 @@
       "path": "/product/apple-airtag",
       "report": "lighthouse/product_apple-airtag.html",
       "scores": {
-        "performance": 52,
+        "performance": 53,
         "accessibility": 81,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 5265.386400000001,
-        "FCP": 1337.2379,
-        "TBT": 1972.986249999999,
+        "LCP": 5274.905699999999,
+        "FCP": 1255.7626,
+        "TBT": 1669.5000000000018,
         "CLS": 0,
-        "SI": 2682.062487710913
+        "SI": 2511.001072197589
       },
       "topIssues": [
         {
