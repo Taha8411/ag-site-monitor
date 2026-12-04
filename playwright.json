@@ -20,7 +20,7 @@
       "ci": {
         "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
         "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
-        "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47017832367"
+        "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47265130575"
       },
       "gitCommit": {
         "shortHash": "5f3691e",
@@ -51,7 +51,7 @@
           "ci": {
             "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
             "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
-            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47017832367"
+            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47265130575"
           },
           "gitCommit": {
             "shortHash": "5f3691e",
@@ -89,7 +89,7 @@
           "ci": {
             "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
             "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
-            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47017832367"
+            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47265130575"
           },
           "gitCommit": {
             "shortHash": "5f3691e",
@@ -133,7 +133,7 @@
           "ci": {
             "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
             "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
-            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47017832367"
+            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47265130575"
           },
           "gitCommit": {
             "shortHash": "5f3691e",
@@ -193,7 +193,7 @@
           "ci": {
             "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
             "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
-            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47017832367"
+            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/47265130575"
           },
           "gitCommit": {
             "shortHash": "5f3691e",
@@ -304,12 +304,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6144,
+                  "duration": 5298,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:28.653Z",
+                  "startTime": "2026-12-04T04:16:24.454Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -337,12 +337,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 5609,
+                  "duration": 5583,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:28.624Z",
+                  "startTime": "2026-12-04T04:16:24.513Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -376,12 +376,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3125,
+                  "duration": 2865,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:35.200Z",
+                  "startTime": "2026-12-04T04:16:33.354Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -399,12 +399,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 3494,
+                  "duration": 2862,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:34.665Z",
+                  "startTime": "2026-12-04T04:16:33.640Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -427,7 +427,7 @@
               "annotations": [
                 {
                   "type": "info",
-                  "description": "Search \"iphone\" → 50 product links (https://www.applegadgetsbd.com/)"
+                  "description": "Search \"iphone\" → 61 product links (https://www.applegadgetsbd.com/)"
                 }
               ],
               "expectedStatus": "passed",
@@ -438,16 +438,16 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3494,
+                  "duration": 2875,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:38.350Z",
+                  "startTime": "2026-12-04T04:16:36.253Z",
                   "annotations": [
                     {
                       "type": "info",
-                      "description": "Search \"iphone\" → 50 product links (https://www.applegadgetsbd.com/)"
+                      "description": "Search \"iphone\" → 61 product links (https://www.applegadgetsbd.com/)"
                     }
                   ],
                   "attachments": []
@@ -466,7 +466,7 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "failed",
-                  "duration": 23971,
+                  "duration": 23042,
                   "error": {
                     "message": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n",
                     "stack": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js:43:45",
@@ -490,7 +490,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:38.189Z",
+                  "startTime": "2026-12-04T04:16:36.519Z",
                   "annotations": [],
                   "attachments": [
                     {
@@ -519,7 +519,7 @@
                   "workerIndex": 11,
                   "parallelIndex": 1,
                   "status": "failed",
-                  "duration": 23316,
+                  "duration": 22238,
                   "error": {
                     "message": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n",
                     "stack": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js:43:45",
@@ -543,7 +543,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 1,
-                  "startTime": "2026-12-03T02:14:02.960Z",
+                  "startTime": "2026-12-04T04:17:00.216Z",
                   "annotations": [],
                   "attachments": [
                     {
@@ -593,12 +593,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2610,
+                  "duration": 2250,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:41.860Z",
+                  "startTime": "2026-12-04T04:16:39.148Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -613,15 +613,15 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 13,
-                  "parallelIndex": 1,
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1873,
+                  "duration": 1587,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:14:27.088Z",
+                  "startTime": "2026-12-04T04:17:22.991Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -650,12 +650,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2709,
+                  "duration": 2432,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:44.484Z",
+                  "startTime": "2026-12-04T04:16:41.425Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -670,15 +670,15 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 13,
-                  "parallelIndex": 1,
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2162,
+                  "duration": 1760,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:14:29.092Z",
+                  "startTime": "2026-12-04T04:17:24.649Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -724,7 +724,7 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "failed",
-                  "duration": 3571,
+                  "duration": 2033,
                   "error": {
                     "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
                     "stack": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55",
@@ -748,7 +748,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:28.648Z",
+                  "startTime": "2026-12-04T04:16:24.508Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -786,7 +786,7 @@
                   "workerIndex": 4,
                   "parallelIndex": 1,
                   "status": "failed",
-                  "duration": 2974,
+                  "duration": 2381,
                   "error": {
                     "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
                     "stack": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55",
@@ -810,7 +810,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 1,
-                  "startTime": "2026-12-03T02:13:33.338Z",
+                  "startTime": "2026-12-04T04:16:31.084Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -878,12 +878,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1973,
+                  "duration": 1782,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:37.625Z",
+                  "startTime": "2026-12-04T04:16:34.093Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -930,12 +930,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1536,
+                  "duration": 1018,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:39.738Z",
+                  "startTime": "2026-12-04T04:16:35.958Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -986,12 +986,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1395,
+                  "duration": 1562,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:41.295Z",
+                  "startTime": "2026-12-04T04:16:36.987Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1042,12 +1042,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1540,
+                  "duration": 1402,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:42.717Z",
+                  "startTime": "2026-12-04T04:16:38.559Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1094,12 +1094,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1698,
+                  "duration": 1407,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:44.274Z",
+                  "startTime": "2026-12-04T04:16:39.982Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1150,7 +1150,7 @@
                   "workerIndex": 5,
                   "parallelIndex": 1,
                   "status": "failed",
-                  "duration": 1487,
+                  "duration": 1545,
                   "error": {
                     "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
                     "stack": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55",
@@ -1174,7 +1174,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:45.989Z",
+                  "startTime": "2026-12-04T04:16:41.400Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1213,10 +1213,10 @@
                   }
                 },
                 {
-                  "workerIndex": 7,
+                  "workerIndex": 6,
                   "parallelIndex": 1,
                   "status": "failed",
-                  "duration": 2317,
+                  "duration": 1729,
                   "error": {
                     "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
                     "stack": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55",
@@ -1240,7 +1240,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 1,
-                  "startTime": "2026-12-03T02:13:48.176Z",
+                  "startTime": "2026-12-04T04:16:43.530Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1316,7 +1316,7 @@
                   "workerIndex": 8,
                   "parallelIndex": 1,
                   "status": "failed",
-                  "duration": 2334,
+                  "duration": 2464,
                   "error": {
                     "message": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
                     "stack": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:53:43",
@@ -1340,7 +1340,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:51.370Z",
+                  "startTime": "2026-12-04T04:16:46.262Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1382,7 +1382,7 @@
                   "workerIndex": 9,
                   "parallelIndex": 1,
                   "status": "failed",
-                  "duration": 1860,
+                  "duration": 1757,
                   "error": {
                     "message": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
                     "stack": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:53:43",
@@ -1406,7 +1406,7 @@
                   "stdout": [],
                   "stderr": [],
                   "retry": 1,
-                  "startTime": "2026-12-03T02:13:54.443Z",
+                  "startTime": "2026-12-04T04:16:49.371Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1478,12 +1478,12 @@
                   "workerIndex": 10,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 2084,
+                  "duration": 1430,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:57.220Z",
+                  "startTime": "2026-12-04T04:16:51.942Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1534,12 +1534,12 @@
                   "workerIndex": 10,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1242,
+                  "duration": 1212,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:59.502Z",
+                  "startTime": "2026-12-04T04:16:53.577Z",
                   "annotations": [
                     {
                       "type": "info",
@@ -1583,11 +1583,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "3882"
+                  "description": "3343"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "508"
+                  "description": "979"
                 },
                 {
                   "type": "status",
@@ -1602,20 +1602,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 4386,
+                  "duration": 3618,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:28.639Z",
+                  "startTime": "2026-12-04T04:16:24.469Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "3882"
+                      "description": "3343"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "508"
+                      "description": "979"
                     },
                     {
                       "type": "status",
@@ -1632,11 +1632,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2858"
+                  "description": "2240"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "428"
+                  "description": "432"
                 },
                 {
                   "type": "status",
@@ -1648,23 +1648,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 6,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3416,
+                  "duration": 2712,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:47.866Z",
+                  "startTime": "2026-12-04T04:16:44.245Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2858"
+                      "description": "2240"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "428"
+                      "description": "432"
                     },
                     {
                       "type": "status",
@@ -1692,11 +1692,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "3444"
+                  "description": "2621"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "596"
+                  "description": "521"
                 },
                 {
                   "type": "status",
@@ -1711,20 +1711,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 3883,
+                  "duration": 2920,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:33.429Z",
+                  "startTime": "2026-12-04T04:16:31.666Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "3444"
+                      "description": "2621"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "596"
+                      "description": "521"
                     },
                     {
                       "type": "status",
@@ -1741,11 +1741,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2031"
+                  "description": "2051"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "492"
+                  "description": "459"
                 },
                 {
                   "type": "status",
@@ -1757,23 +1757,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 6,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2436,
+                  "duration": 2555,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:51.405Z",
+                  "startTime": "2026-12-04T04:16:47.106Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2031"
+                      "description": "2051"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "492"
+                      "description": "459"
                     },
                     {
                       "type": "status",
@@ -1801,11 +1801,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2660"
+                  "description": "2371"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "483"
+                  "description": "489"
                 },
                 {
                   "type": "status",
@@ -1820,20 +1820,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 3154,
+                  "duration": 2750,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:37.339Z",
+                  "startTime": "2026-12-04T04:16:34.594Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2660"
+                      "description": "2371"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "483"
+                      "description": "489"
                     },
                     {
                       "type": "status",
@@ -1850,11 +1850,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2379"
+                  "description": "2123"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "474"
+                  "description": "469"
                 },
                 {
                   "type": "status",
@@ -1866,23 +1866,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 6,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2718,
+                  "duration": 2616,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:53.860Z",
+                  "startTime": "2026-12-04T04:16:49.680Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2379"
+                      "description": "2123"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "474"
+                      "description": "469"
                     },
                     {
                       "type": "status",
@@ -1910,11 +1910,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2278"
+                  "description": "2066"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "491"
+                  "description": "456"
                 },
                 {
                   "type": "status",
@@ -1929,20 +1929,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 2548,
+                  "duration": 2342,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:40.520Z",
+                  "startTime": "2026-12-04T04:16:37.379Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2278"
+                      "description": "2066"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "491"
+                      "description": "456"
                     },
                     {
                       "type": "status",
@@ -1959,11 +1959,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "3171"
+                  "description": "1976"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "451"
+                  "description": "465"
                 },
                 {
                   "type": "status",
@@ -1975,23 +1975,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 6,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3523,
+                  "duration": 2316,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:56.590Z",
+                  "startTime": "2026-12-04T04:16:52.310Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "3171"
+                      "description": "1976"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "451"
+                      "description": "465"
                     },
                     {
                       "type": "status",
@@ -2019,11 +2019,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2361"
+                  "description": "2055"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "488"
+                  "description": "466"
                 },
                 {
                   "type": "status",
@@ -2038,20 +2038,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 2766,
+                  "duration": 2332,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:43.095Z",
+                  "startTime": "2026-12-04T04:16:39.737Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2361"
+                      "description": "2055"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "488"
+                      "description": "466"
                     },
                     {
                       "type": "status",
@@ -2068,7 +2068,7 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2160"
+                  "description": "1735"
                 },
                 {
                   "type": "ttfbMs",
@@ -2084,19 +2084,19 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 6,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2540,
+                  "duration": 1989,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:14:00.134Z",
+                  "startTime": "2026-12-04T04:16:54.640Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2160"
+                      "description": "1735"
                     },
                     {
                       "type": "ttfbMs",
@@ -2128,11 +2128,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2815"
+                  "description": "2076"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "470"
+                  "description": "299"
                 },
                 {
                   "type": "status",
@@ -2147,20 +2147,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 3251,
+                  "duration": 2445,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:45.874Z",
+                  "startTime": "2026-12-04T04:16:42.079Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2815"
+                      "description": "2076"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "470"
+                      "description": "299"
                     },
                     {
                       "type": "status",
@@ -2177,11 +2177,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2656"
+                  "description": "1916"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "465"
+                  "description": "460"
                 },
                 {
                   "type": "status",
@@ -2193,23 +2193,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 6,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2949,
+                  "duration": 2127,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:14:02.698Z",
+                  "startTime": "2026-12-04T04:16:56.639Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2656"
+                      "description": "1916"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "465"
+                      "description": "460"
                     },
                     {
                       "type": "status",
@@ -2237,19 +2237,15 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2343"
+                  "description": "863"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "458"
+                  "description": "416"
                 },
                 {
                   "type": "status",
                   "description": "200"
-                },
-                {
-                  "type": "warn",
-                  "description": "JS errors: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
                 }
               ],
               "expectedStatus": "passed",
@@ -2260,28 +2256,24 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 2641,
+                  "duration": 1908,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:49.141Z",
+                  "startTime": "2026-12-04T04:16:44.546Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2343"
+                      "description": "863"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "458"
+                      "description": "416"
                     },
                     {
                       "type": "status",
                       "description": "200"
-                    },
-                    {
-                      "type": "warn",
-                      "description": "JS errors: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
                     }
                   ],
                   "attachments": []
@@ -2294,11 +2286,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "1863"
+                  "description": "1524"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "471"
+                  "description": "429"
                 },
                 {
                   "type": "status",
@@ -2314,97 +2306,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 6,
-                  "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 19881,
-                  "error": {
-                    "message": "Error: load time 19038 ms\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m8000\u001b[39m\nReceived:   \u001b[31m19038\u001b[39m",
-                    "stack": "Error: load time 19038 ms\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m8000\u001b[39m\nReceived:   \u001b[31m19038\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js:40:46",
-                    "location": {
-                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js",
-                      "column": 46,
-                      "line": 40
-                    },
-                    "snippet": "  38 |     await expect(page).toHaveTitle(/\\S/);\n  39 |     await expect(page.locator('body')).not.toContainText(/Application error|Internal Server Error|404 - Page Not Found/i);\n> 40 |     expect(loadMs, `load time ${loadMs} ms`).toBeLessThan(thresholds.pageLoadMs);\n     |                                              ^\n  41 |     expect(serverErrors, 'first-party 5xx responses').toEqual([]);\n  42 |   });\n  43 | }"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js",
-                        "column": 46,
-                        "line": 40
-                      },
-                      "message": "Error: load time 19038 ms\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m8000\u001b[39m\nReceived:   \u001b[31m19038\u001b[39m\n\n  38 |     await expect(page).toHaveTitle(/\\S/);\n  39 |     await expect(page.locator('body')).not.toContainText(/Application error|Internal Server Error|404 - Page Not Found/i);\n> 40 |     expect(loadMs, `load time ${loadMs} ms`).toBeLessThan(thresholds.pageLoadMs);\n     |                                              ^\n  41 |     expect(serverErrors, 'first-party 5xx responses').toEqual([]);\n  42 |   });\n  43 | }\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js:40:46"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-03T02:14:05.665Z",
-                  "annotations": [
-                    {
-                      "type": "loadMs",
-                      "description": "19038"
-                    },
-                    {
-                      "type": "ttfbMs",
-                      "description": "1051"
-                    },
-                    {
-                      "type": "status",
-                      "description": "200"
-                    },
-                    {
-                      "type": "warn",
-                      "description": "Slow load: 19038 ms"
-                    },
-                    {
-                      "type": "warn",
-                      "description": "JS errors: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
-                    }
-                  ],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/smoke--smoke-Offers-loads-mobile/test-failed-1.png"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/smoke--smoke-Offers-loads-mobile/error-context.md"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/smoke--smoke-Offers-loads-mobile/trace.zip"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js",
-                    "column": 46,
-                    "line": 40
-                  }
-                },
-                {
-                  "workerIndex": 12,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2303,
+                  "duration": 1806,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
-                  "retry": 1,
-                  "startTime": "2026-12-03T02:14:26.137Z",
+                  "retry": 0,
+                  "startTime": "2026-12-04T04:16:58.777Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "1863"
+                      "description": "1524"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "471"
+                      "description": "429"
                     },
                     {
                       "type": "status",
@@ -2418,7 +2336,7 @@
                   "attachments": []
                 }
               ],
-              "status": "flaky"
+              "status": "expected"
             }
           ],
           "id": "2c14808d47b386fba9eb-8b2f92c41985d8d16601",
@@ -2436,11 +2354,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "1621"
+                  "description": "1955"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "877"
+                  "description": "933"
                 },
                 {
                   "type": "status",
@@ -2455,20 +2373,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 1867,
+                  "duration": 2225,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:51.797Z",
+                  "startTime": "2026-12-04T04:16:46.468Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "1621"
+                      "description": "1955"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "877"
+                      "description": "933"
                     },
                     {
                       "type": "status",
@@ -2485,11 +2403,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2155"
+                  "description": "1721"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "973"
+                  "description": "1059"
                 },
                 {
                   "type": "status",
@@ -2501,23 +2419,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 12,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2558,
+                  "duration": 1986,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:14:28.560Z",
+                  "startTime": "2026-12-04T04:17:00.592Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2155"
+                      "description": "1721"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "973"
+                      "description": "1059"
                     },
                     {
                       "type": "status",
@@ -2545,11 +2463,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2262"
+                  "description": "2105"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "450"
+                  "description": "471"
                 },
                 {
                   "type": "status",
@@ -2564,20 +2482,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 2468,
+                  "duration": 2355,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:53.683Z",
+                  "startTime": "2026-12-04T04:16:48.731Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2262"
+                      "description": "2105"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "450"
+                      "description": "471"
                     },
                     {
                       "type": "status",
@@ -2594,11 +2512,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "1701"
+                  "description": "1361"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "455"
+                  "description": "489"
                 },
                 {
                   "type": "status",
@@ -2610,23 +2528,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 12,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1970,
+                  "duration": 1575,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:14:31.137Z",
+                  "startTime": "2026-12-04T04:17:02.585Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "1701"
+                      "description": "1361"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "455"
+                      "description": "489"
                     },
                     {
                       "type": "status",
@@ -2654,11 +2572,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "2912"
+                  "description": "2132"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "464"
+                  "description": "460"
                 },
                 {
                   "type": "status",
@@ -2673,20 +2591,20 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 3269,
+                  "duration": 2443,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:13:56.168Z",
+                  "startTime": "2026-12-04T04:16:51.106Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "2912"
+                      "description": "2132"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "464"
+                      "description": "460"
                     },
                     {
                       "type": "status",
@@ -2703,11 +2621,11 @@
               "annotations": [
                 {
                   "type": "loadMs",
-                  "description": "3930"
+                  "description": "2471"
                 },
                 {
                   "type": "ttfbMs",
-                  "description": "488"
+                  "description": "1136"
                 },
                 {
                   "type": "status",
@@ -2719,23 +2637,23 @@
               "projectName": "mobile",
               "results": [
                 {
-                  "workerIndex": 12,
+                  "workerIndex": 7,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4256,
+                  "duration": 2740,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T02:14:33.122Z",
+                  "startTime": "2026-12-04T04:17:04.168Z",
                   "annotations": [
                     {
                       "type": "loadMs",
-                      "description": "3930"
+                      "description": "2471"
                     },
                     {
                       "type": "ttfbMs",
-                      "description": "488"
+                      "description": "1136"
                     },
                     {
                       "type": "status",
@@ -2758,11 +2676,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-03T02:13:27.938Z",
-    "duration": 69493.457,
-    "expected": 35,
+    "startTime": "2026-12-04T04:16:23.909Z",
+    "duration": 62539.685,
+    "expected": 36,
     "skipped": 0,
     "unexpected": 4,
-    "flaky": 1
+    "flaky": 0
   }
 }
