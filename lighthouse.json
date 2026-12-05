@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-04T04:18:46.627Z",
+  "generatedAt": "2026-12-05T11:58:43.128Z",
   "results": [
     {
       "path": "/",
       "report": "lighthouse/home.html",
       "scores": {
-        "performance": 46,
+        "performance": 44,
         "accessibility": 82,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 11130.60644,
-        "FCP": 2454.4322,
-        "TBT": 1127.76588,
+        "LCP": 7535.610100000002,
+        "FCP": 2490.0204,
+        "TBT": 1816.4999999999973,
         "CLS": 0,
-        "SI": 4366.376950367883
+        "SI": 3594.989752818232
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 2280
+          "savingsMs": 1350
         },
         {
           "title": "Reduce unused CSS",
@@ -38,16 +38,16 @@
         "seo": 100
       },
       "metrics": {
-        "LCP": 7204.52325,
-        "FCP": 1709.0962,
-        "TBT": 1625.9707500000004,
+        "LCP": 6009.735100000002,
+        "FCP": 1742.2624,
+        "TBT": 2456.4999999999995,
         "CLS": 0,
-        "SI": 1709.0962
+        "SI": 1944.7685871545505
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1350
+          "savingsMs": 900
         }
       ]
     },
@@ -55,22 +55,22 @@
       "path": "/product/apple-airtag",
       "report": "lighthouse/product_apple-airtag.html",
       "scores": {
-        "performance": 52,
+        "performance": 48,
         "accessibility": 81,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 6016.536400000001,
-        "FCP": 1241.306,
-        "TBT": 1218,
+        "LCP": 7065.701800000001,
+        "FCP": 1353.6334000000002,
+        "TBT": 1756.9991,
         "CLS": 0,
-        "SI": 3873.877266370784
+        "SI": 3581.8892186611483
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 900
+          "savingsMs": 1200
         }
       ]
     }

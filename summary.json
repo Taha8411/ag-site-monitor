@@ -1,6 +1,6 @@
 {
   "site": "https://www.applegadgetsbd.com",
-  "date": "2026-12-04T04:18:46.722Z",
+  "date": "2026-12-05T11:58:43.534Z",
   "status": "FAIL",
   "tests": {
     "total": 40,
@@ -9,12 +9,12 @@
     "flaky": 0
   },
   "healthFails": 0,
-  "warnings": 10,
-  "avgLoadMs": 2035,
+  "warnings": 13,
+  "avgLoadMs": 2736,
   "brokenLinks": 0,
-  "sslDaysLeft": 65,
+  "sslDaysLeft": 64,
   "lighthouseHome": {
-    "performance": 46,
+    "performance": 44,
     "accessibility": 82,
     "best-practices": 69,
     "seo": 100
