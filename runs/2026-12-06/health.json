@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-06T11:53:15.449Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "63 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15042 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 982 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15042,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/brands/amazfit",
+        "status": 200,
+        "ms": 1013
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-mmj05-crystal-tws-bluetooth-speaker",
+        "status": 200,
+        "ms": 1147
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/maono-pd100u-dynamic-usb-microphone",
+        "status": 200,
+        "ms": 1042
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/inphic-in9-pro-wireless-gaming-mouse",
+        "status": 200,
+        "ms": 1308
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/thermalright-tb750s-750w-atx-power-supply",
+        "status": 200,
+        "ms": 1447
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/eweadn-x75-v2-mechanical-keyboard",
+        "status": 200,
+        "ms": 1580
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/amazfit-active-2-smart-watch-premium-version",
+        "status": 200,
+        "ms": 911
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/enchen-h6-hair-straightener-brush",
+        "status": 200,
+        "ms": 795
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1067g2h-liu-ip-camera",
+        "status": 200,
+        "ms": 892
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dahua-hac-hfw1500tlmp-il-a-5mp-smart-dual-light-hdcvi-bullet-cc-camera",
+        "status": 200,
+        "ms": 979
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1323g2-liu-2mp-smart-hybrid-light-fixed-turret-network-camera",
+        "status": 200,
+        "ms": 877
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/wiwu-wi-wm005-duo-wireless-microphone",
+        "status": 200,
+        "ms": 1004
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/benq-gw2490-ips-monitor",
+        "status": 200,
+        "ms": 827
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dahua-hac-hdw1549xp-a-pro-dome-camera",
+        "status": 200,
+        "ms": 872
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tecno-megabook-t15ra-laptop",
+        "status": 200,
+        "ms": 544
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/fastrack-rider-smart-watch",
+        "status": 200,
+        "ms": 779
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/edifier-x2-pro-earbuds",
+        "status": 200,
+        "ms": 871
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/awei-pa-12-fast-charging-power-bank-30000mah",
+        "status": 200,
+        "ms": 1346
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kemei-km-1550-professional-hair-clipper-and-trimmer",
+        "status": 200,
+        "ms": 548
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/toten-9u-network-cabinet",
+        "status": 200,
+        "ms": 865
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/meari-s2-plus-4mp-outdoor-smart-ptz-wifi-camera",
+        "status": 200,
+        "ms": 823
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xiaomi-dcl002cm-mijia-induction-cooker",
+        "status": 200,
+        "ms": 888
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tenda-ch9-wca-dual-lens-wifi-camera",
+        "status": 200,
+        "ms": 833
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/revenger-z05-webcam",
+        "status": 200,
+        "ms": 1454
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/vgr-v-349-professional-washable-shaving-machine-for-men",
+        "status": 200,
+        "ms": 781
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-w32c7hg-32-inch-google-tv",
+        "status": 200,
+        "ms": 1142
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tp-link-tapo-c225-4mp-pantilt-ai-wi-fi-camera",
+        "status": 200,
+        "ms": 644
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1367g2h-liu-ip-camera",
+        "status": 200,
+        "ms": 975
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/iqoo-z10-turbo",
+        "status": 200,
+        "ms": 574
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/inphic-w2-ii-gaming-mouse",
+        "status": 200,
+        "ms": 1633
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/galaxy-s26",
+        "status": 200,
+        "ms": 596
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oraimo-halo-airy-oep-650-type-c-wired-headphone",
+        "status": 200,
+        "ms": 1080
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kaloc-klc-ds150-adjustable-single-monitor-arm",
+        "status": 200,
+        "ms": 1529
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2ce70df0t-mfs-2mp-colorvu-audio-fixed-turret-camera",
+        "status": 200,
+        "ms": 1120
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/cooler-master-masterbox-td500-mesh-v2-casing",
+        "status": 200,
+        "ms": 1132
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/anker-nano-a83d2-usb-c-hub",
+        "status": 200,
+        "ms": 1087
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/awei-ka5-20w-portable-bluetooth-speaker-2400mah",
+        "status": 200,
+        "ms": 823
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/usb-rechargeable-aa-type-c-batteries-4pcs",
+        "status": 200,
+        "ms": 819
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/onten-otn-ms331-wireless-mouse",
+        "status": 200,
+        "ms": 844
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dahua-hac-pt1200a-il-a-camera",
+        "status": 200,
+        "ms": 847
+      }
+    ],
+    "avgMs": 982
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 63
+  }
+}
