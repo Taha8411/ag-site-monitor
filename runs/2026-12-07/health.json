@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-07T13:22:08.605Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "62 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15053 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 776 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15053,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/product/samsung-3-in-1-wireless-charger-trio-9w-black-ep-p6300",
+        "status": 200,
+        "ms": 724
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oraimo-ocd-l53-fastline-2-4a-fast-usb-to-charging-lightning-cable",
+        "status": 200,
+        "ms": 476
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-ew73-tws-earbuds",
+        "status": 200,
+        "ms": 840
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/pixel-8-pro",
+        "status": 200,
+        "ms": 624
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/awei-t108-tws-gaming-earbuds",
+        "status": 200,
+        "ms": 1115
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/rapoo-8000m-multi-mode-wireless-keyboard-and-mouse-combo",
+        "status": 200,
+        "ms": 1117
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xundd-xdch-114-3-in-1-foldable-magnetic-wireless-charger",
+        "status": 200,
+        "ms": 782
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oraimo-otr-210-smart-trimmer-home",
+        "status": 200,
+        "ms": 415
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/skullcandy-dime-3-true-wireless-earbuds",
+        "status": 200,
+        "ms": 1059
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/galaxy-buds3",
+        "status": 200,
+        "ms": 961
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bose-soundsports-wireless-headphone",
+        "status": 200,
+        "ms": 967
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/sharge-icemag-2-qi2-magnetic-active-cooling-power-bank-10000mah",
+        "status": 200,
+        "ms": 927
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-adaman-metal-digital-display-quick-charge-power-bank-20000mah-65w",
+        "status": 200,
+        "ms": 820
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/mcdodo-ca-3160-auto-power-off-type-c-to-lightning-transparent-data-cable-36w-1-2m",
+        "status": 200,
+        "ms": 932
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/joyroom-s-ul012a12-lightning-cable",
+        "status": 200,
+        "ms": 879
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/civic-coded-lock-15-inch-office-bag",
+        "status": 200,
+        "ms": 1135
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/national-viewing-glass-window-air-fryer-10l",
+        "status": 200,
+        "ms": 451
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/foneng-t66-type-c-in-ear-earphone",
+        "status": 200,
+        "ms": 1335
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/smart-sek-p18es-electric-kettle",
+        "status": 200,
+        "ms": 493
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/deepcool-assassin-vc-elite-cpu-cooler",
+        "status": 200,
+        "ms": 950
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v004g-9budf-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 1207
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/titan-neo-curve-1885sl02-mens-watch",
+        "status": 200,
+        "ms": 734
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/antec-i-shape-prism-graphics-card-holder",
+        "status": 200,
+        "ms": 847
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/boat-rockerz-255-anc-wireless-earphone",
+        "status": 200,
+        "ms": 494
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-d5022f2-2p2cbd-100hz-full-hd-215-ips-monitor",
+        "status": 200,
+        "ms": 438
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hp-omnibook-flip-next-gen-ai-14z-kc000-laptop",
+        "status": 200,
+        "ms": 682
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/jbl-live-200-bt-wireless-in-ear-neckband",
+        "status": 200,
+        "ms": 747
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dell-tower-ect1250-intel-core-i5-14500-brand-pc",
+        "status": 200,
+        "ms": 984
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/uniq-glase-pro-ultra-clear-snap-closure-case-for-airpods-pro-3",
+        "status": 200,
+        "ms": 918
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-z53a-car-charger",
+        "status": 200,
+        "ms": 815
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-youth-dual-time-aeq-110w-1a3vdf-resin-belt-mens-watch",
+        "status": 200,
+        "ms": 728
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-youth-world-time-ae-1000w-3avdf-digital-resin-belt-mens-watch",
+        "status": 200,
+        "ms": 716
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/awei-t28-pro-rgb-gaming-earbuds",
+        "status": 200,
+        "ms": 458
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hp-victus-15-fb2082wm-amd-ryzen-5-8645hs-gaming-laptop",
+        "status": 200,
+        "ms": 432
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/curren-9068-quartz-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 729
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/deepcool-ak400-digital-se-cpu-cooler",
+        "status": 200,
+        "ms": 459
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/vision-vsbl-s25-blender",
+        "status": 200,
+        "ms": 790
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/deepcool-ak620-digital-se-cpu-cooler",
+        "status": 200,
+        "ms": 527
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/american-tourister-holiday-luggage",
+        "status": 200,
+        "ms": 542
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-metal-gleam-series-9-in-1-multifunctional-type-c-hub",
+        "status": 200,
+        "ms": 793
+      }
+    ],
+    "avgMs": 776
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 62
+  }
+}

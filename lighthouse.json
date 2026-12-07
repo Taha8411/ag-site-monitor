@@ -1,26 +1,53 @@
 {
-  "generatedAt": "2026-12-06T11:54:44.692Z",
+  "generatedAt": "2026-12-07T13:23:22.627Z",
   "results": [
     {
       "path": "/",
       "report": "lighthouse/home.html",
       "scores": {
-        "performance": 42,
+        "performance": 43,
         "accessibility": 82,
-        "best-practices": 69,
+        "best-practices": 65,
         "seo": 100
       },
       "metrics": {
-        "LCP": 6609.40406,
-        "FCP": 2171.1097,
-        "TBT": 1848.5,
+        "LCP": 10258.451699999998,
+        "FCP": 2423.4798000000005,
+        "TBT": 1701.4999999999982,
         "CLS": 0,
-        "SI": 6207.809555025258
+        "SI": 4021.184636776763
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1370
+          "savingsMs": 1250
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
+        }
+      ]
+    },
+    {
+      "path": "/category/mobile-phone",
+      "report": "lighthouse/category_mobile-phone.html",
+      "scores": {
+        "performance": 46,
+        "accessibility": 85,
+        "best-practices": 77,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 8398.002399999998,
+        "FCP": 1822.8132000000003,
+        "TBT": 2028,
+        "CLS": 0,
+        "SI": 3234.94060405886
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1350
         },
         {
           "title": "Reduce unused CSS",
@@ -29,52 +56,29 @@
       ]
     },
     {
-      "path": "/category/mobile-phone",
-      "report": "lighthouse/category_mobile-phone.html",
-      "scores": {
-        "performance": 48,
-        "accessibility": 85,
-        "best-practices": 77,
-        "seo": 100
-      },
-      "metrics": {
-        "LCP": 6320.202699999999,
-        "FCP": 1691.9207000000001,
-        "TBT": 2622.4717999999993,
-        "CLS": 0,
-        "SI": 1900.7922949711976
-      },
-      "topIssues": [
-        {
-          "title": "Reduce unused JavaScript",
-          "savingsMs": 1350
-        }
-      ]
-    },
-    {
       "path": "/product/apple-airtag",
       "report": "lighthouse/product_apple-airtag.html",
       "scores": {
-        "performance": 51,
+        "performance": 57,
         "accessibility": 81,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 5562.663700000001,
-        "FCP": 1248.4143,
-        "TBT": 1982.9030999999995,
+        "LCP": 4823.9701,
+        "FCP": 1263.8932999999997,
+        "TBT": 1326.4999999999982,
         "CLS": 0,
-        "SI": 3276.9435442211775
+        "SI": 3206.1567583541755
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 900
+          "savingsMs": 300
         },
         {
-          "title": "Reduce initial server response time",
-          "savingsMs": 601
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
         }
       ]
     }
