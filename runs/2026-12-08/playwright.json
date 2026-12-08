@@ -1,0 +1,2804 @@
+{
+  "config": {
+    "argv": [
+      "/opt/hostedtoolcache/node/22.23.5/x64/bin/node",
+      "/home/runner/work/ag-site-monitor/ag-site-monitor/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/home/runner/work/ag-site-monitor/ag-site-monitor/playwright.config.js",
+    "rootDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+        "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+        "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/48080736940"
+      },
+      "gitCommit": {
+        "shortHash": "5f3691e",
+        "hash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+        "subject": "Delete daily-site-test.yml",
+        "body": "Delete daily-site-test.yml",
+        "author": {
+          "name": "Taha8411",
+          "email": "69293352+Taha8411@users.noreply.github.com",
+          "time": 1794647615000
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "time": 1794647615000
+        },
+        "branch": "main"
+      },
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/48080736940"
+          },
+          "gitCommit": {
+            "shortHash": "5f3691e",
+            "hash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "subject": "Delete daily-site-test.yml",
+            "body": "Delete daily-site-test.yml",
+            "author": {
+              "name": "Taha8411",
+              "email": "69293352+Taha8411@users.noreply.github.com",
+              "time": 1794647615000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1794647615000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 4
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/48080736940"
+          },
+          "gitCommit": {
+            "shortHash": "5f3691e",
+            "hash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "subject": "Delete daily-site-test.yml",
+            "body": "Delete daily-site-test.yml",
+            "author": {
+              "name": "Taha8411",
+              "email": "69293352+Taha8411@users.noreply.github.com",
+              "time": 1794647615000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1794647615000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 4
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests",
+        "testIgnore": [
+          "/seo\\.spec/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/48080736940"
+          },
+          "gitCommit": {
+            "shortHash": "5f3691e",
+            "hash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "subject": "Delete daily-site-test.yml",
+            "body": "Delete daily-site-test.yml",
+            "author": {
+              "name": "Taha8411",
+              "email": "69293352+Taha8411@users.noreply.github.com",
+              "time": 1794647615000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1794647615000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 4
+        },
+        "name": "desktop",
+        "testDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests",
+        "snapshotDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://www.applegadgetsbd.com",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 AG-DailyTest/1.0",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "navigationTimeout": 45000,
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/Taha8411/ag-site-monitor/commit/5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "commitHash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "buildHref": "https://github.com/Taha8411/ag-site-monitor/actions/runs/48080736940"
+          },
+          "gitCommit": {
+            "shortHash": "5f3691e",
+            "hash": "5f3691e76aaff50fd7223f5e6c71e9f6b27bdb96",
+            "subject": "Delete daily-site-test.yml",
+            "body": "Delete daily-site-test.yml",
+            "author": {
+              "name": "Taha8411",
+              "email": "69293352+Taha8411@users.noreply.github.com",
+              "time": 1794647615000
+            },
+            "committer": {
+              "name": "GitHub",
+              "email": "noreply@github.com",
+              "time": 1794647615000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 4
+        },
+        "name": "mobile",
+        "testDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests",
+        "snapshotDir": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://www.applegadgetsbd.com",
+          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Mobile Safari/537.36",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "navigationTimeout": 45000,
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "screen": {
+            "width": 412,
+            "height": 915
+          },
+          "deviceScaleFactor": 2.625,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "mobile"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/playwright.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/playwright",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "e2e.spec.js",
+      "file": "e2e.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[e2e] Browse: category → product page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "42 product links on category"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13023,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:10.732Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "42 product links on category"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "42 product links on category"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 11489,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:10.789Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "42 product links on category"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-5f9a2e0935c2529feb36",
+          "file": "e2e.spec.js",
+          "line": 8,
+          "column": 1
+        },
+        {
+          "title": "[e2e] Product page: title, price, buy button, images",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2748,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:25.896Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3528,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:24.354Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-82c8a7315e24ed3add09",
+          "file": "e2e.spec.js",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "[e2e] Search returns products",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Search \"iphone\" → 61 product links (https://www.applegadgetsbd.com/)"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7397,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:28.660Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Search \"iphone\" → 61 product links (https://www.applegadgetsbd.com/)"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 27242,
+                  "error": {
+                    "message": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n",
+                    "stack": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js:43:45",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js",
+                      "column": 45,
+                      "line": 43
+                    },
+                    "snippet": "  41 |     input = page.locator('input#search, input[name=\"search\"], input[type=\"search\"]').locator('visible=true').first();\n  42 |   }\n> 43 |   await expect(input, 'search box visible').toBeVisible();\n     |                                             ^\n  44 |   await input.fill(config.searchTerm);\n  45 |   await input.press('Enter');\n  46 |   await page.waitForLoadState('domcontentloaded');"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js",
+                        "column": 45,
+                        "line": 43
+                      },
+                      "message": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n\n\n  41 |     input = page.locator('input#search, input[name=\"search\"], input[type=\"search\"]').locator('visible=true').first();\n  42 |   }\n> 43 |   await expect(input, 'search box visible').toBeVisible();\n     |                                             ^\n  44 |   await input.fill(config.searchTerm);\n  45 |   await input.press('Enter');\n  46 |   await page.waitForLoadState('domcontentloaded');\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js:43:45"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:27.909Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/e2e--e2e-Search-returns-products-mobile/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/e2e--e2e-Search-returns-products-mobile/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/e2e--e2e-Search-returns-products-mobile/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js",
+                    "column": 45,
+                    "line": 43
+                  }
+                },
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 26521,
+                  "error": {
+                    "message": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n",
+                    "stack": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js:43:45",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js",
+                      "column": 45,
+                      "line": 43
+                    },
+                    "snippet": "  41 |     input = page.locator('input#search, input[name=\"search\"], input[type=\"search\"]').locator('visible=true').first();\n  42 |   }\n> 43 |   await expect(input, 'search box visible').toBeVisible();\n     |                                             ^\n  44 |   await input.fill(config.searchTerm);\n  45 |   await input.press('Enter');\n  46 |   await page.waitForLoadState('domcontentloaded');"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js",
+                        "column": 45,
+                        "line": 43
+                      },
+                      "message": "Error: search box visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - search box visible locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('input#search, input[name=\"search\"], input[type=\"search\"]').visible().first()\u001b[22m\n\n\n  41 |     input = page.locator('input#search, input[name=\"search\"], input[type=\"search\"]').locator('visible=true').first();\n  42 |   }\n> 43 |   await expect(input, 'search box visible').toBeVisible();\n     |                                             ^\n  44 |   await input.fill(config.searchTerm);\n  45 |   await input.press('Enter');\n  46 |   await page.waitForLoadState('domcontentloaded');\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js:43:45"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-12-08T14:32:55.936Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/e2e--e2e-Search-returns-products-mobile-retry1/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/e2e--e2e-Search-returns-products-mobile-retry1/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/e2e--e2e-Search-returns-products-mobile-retry1/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/e2e.spec.js",
+                    "column": 45,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-10d2f5169672845d479a",
+          "file": "e2e.spec.js",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "[e2e] Cart page opens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2696,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:36.074Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1852,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:33:23.360Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-938a5c901532d38bc788",
+          "file": "e2e.spec.js",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "[e2e] Header & footer render",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6507,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:38.780Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5964,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:33:25.305Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-12a08f92ec2d24251ab3",
+          "file": "e2e.spec.js",
+          "line": 58,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "seo.spec.js",
+      "file": "seo.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[seo] Home",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(58): Smartphones, Gadgets & Premium Accessories | Apple Gadgets"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: WebSite, SearchAction, EntryPoint, LocalBusiness, Organization, OpeningHoursSpecification, PostalAddress, Country, ContactPoint, ImageObject"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 2393,
+                  "error": {
+                    "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
+                    "stack": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                      "column": 55,
+                      "line": 54
+                    },
+                    "snippet": "  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n  53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n> 54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n     |                                                       ^\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n  57 |       const expected = new URL(url(pg.path));"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                        "column": 55,
+                        "line": 54
+                      },
+                      "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n  53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n> 54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n     |                                                       ^\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n  57 |       const expected = new URL(url(pg.path));\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:10.729Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(58): Smartphones, Gadgets & Premium Accessories | Apple Gadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: WebSite, SearchAction, EntryPoint, LocalBusiness, Organization, OpeningHoursSpecification, PostalAddress, Country, ContactPoint, ImageObject"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Home-desktop/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Home-desktop/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Home-desktop/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                    "column": 55,
+                    "line": 54
+                  }
+                },
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1543,
+                  "error": {
+                    "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
+                    "stack": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                      "column": 55,
+                      "line": 54
+                    },
+                    "snippet": "  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n  53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n> 54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n     |                                                       ^\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n  57 |       const expected = new URL(url(pg.path));"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                        "column": 55,
+                        "line": 54
+                      },
+                      "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n  53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n> 54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n     |                                                       ^\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n  57 |       const expected = new URL(url(pg.path));\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-12-08T14:32:15.963Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(58): Smartphones, Gadgets & Premium Accessories | Apple Gadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: WebSite, SearchAction, EntryPoint, LocalBusiness, Organization, OpeningHoursSpecification, PostalAddress, Country, ContactPoint, ImageObject"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Home-desktop-retry1/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Home-desktop-retry1/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Home-desktop-retry1/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                    "column": 55,
+                    "line": 54
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-d64ff383b0b9a76f0b29",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Mobile Phone",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(60): Latest Mobile Phone Price in Bangladesh 2026 | Apple Gadgets"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: none"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2304,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:18.070Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(60): Latest Mobile Phone Price in Bangladesh 2026 | Apple Gadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: none"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-ca556fe6bdafb092286c",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Laptops",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(53): Laptop Price in Bangladesh 2026 | Latest Laptop Price"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: none"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1695,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:20.470Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(53): Laptop Price in Bangladesh 2026 | Latest Laptop Price"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: none"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-851068467671702731a0",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Tablet",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(47): Tablet Price in Bangladesh 2026 | Apple Gadgets"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: none"
+                },
+                {
+                  "type": "warn",
+                  "description": "Meta description length 175 (aim 70–165)"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 10060,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:22.186Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(47): Tablet Price in Bangladesh 2026 | Apple Gadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: none"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Meta description length 175 (aim 70–165)"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-bfa4f9447ef0b4c0aede",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Gadgets & Gears",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(56): Gadgets & Gears Price in Bangladesh 2026 | Apple Gadgets"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: none"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1534,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:32.275Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(56): Gadgets & Gears Price in Bangladesh 2026 | Apple Gadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: none"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-58b928f66c8049b49ac2",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Brand: Apple",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(41): Apple Store in Bangladesh | Apple Gadgets"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: none"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1901,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:33.824Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(41): Apple Store in Bangladesh | Apple Gadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: none"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-5a0c48cb9eea13cd44a5",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Offers",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(18): Offer AppleGadgets"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: none"
+                },
+                {
+                  "type": "warn",
+                  "description": "Title length 18 (aim 20–65)"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1611,
+                  "error": {
+                    "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
+                    "stack": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                      "column": 55,
+                      "line": 54
+                    },
+                    "snippet": "  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n  53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n> 54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n     |                                                       ^\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n  57 |       const expected = new URL(url(pg.path));"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                        "column": 55,
+                        "line": 54
+                      },
+                      "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n  53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n> 54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n     |                                                       ^\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n  57 |       const expected = new URL(url(pg.path));\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:35.738Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(18): Offer AppleGadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: none"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Title length 18 (aim 20–65)"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Offers-desktop/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Offers-desktop/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Offers-desktop/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                    "column": 55,
+                    "line": 54
+                  }
+                },
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 2013,
+                  "error": {
+                    "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
+                    "stack": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                      "column": 55,
+                      "line": 54
+                    },
+                    "snippet": "  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n  53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n> 54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n     |                                                       ^\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n  57 |       const expected = new URL(url(pg.path));"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                        "column": 55,
+                        "line": 54
+                      },
+                      "message": "Error: canonical present\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n  53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n> 54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n     |                                                       ^\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n  57 |       const expected = new URL(url(pg.path));\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:54:55"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-12-08T14:32:38.261Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(18): Offer AppleGadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: none"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Title length 18 (aim 20–65)"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Offers-desktop-retry1/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Offers-desktop-retry1/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Offers-desktop-retry1/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                    "column": 55,
+                    "line": 54
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-93c30eab313fcf7df8c7",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Blog",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(60): AppleGadgets Blog - Tech Product Insights at Your Fingertips"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: Person, ImageObject, WebSite, SearchAction, CollectionPage"
+                },
+                {
+                  "type": "warn",
+                  "description": "Missing og:title / og:image"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 2423,
+                  "error": {
+                    "message": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
+                    "stack": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:53:43",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                      "column": 43,
+                      "line": 53
+                    },
+                    "snippet": "  51 |     expect.soft(d.desc, 'meta description present').not.toBe('');\n  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n> 53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n     |                                           ^\n  54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                        "column": 43,
+                        "line": 53
+                      },
+                      "message": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n\n  51 |     expect.soft(d.desc, 'meta description present').not.toBe('');\n  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n> 53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n     |                                           ^\n  54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:53:43"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:41.150Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(60): AppleGadgets Blog - Tech Product Insights at Your Fingertips"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: Person, ImageObject, WebSite, SearchAction, CollectionPage"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Missing og:title / og:image"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Blog-desktop/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Blog-desktop/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Blog-desktop/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                    "column": 43,
+                    "line": 53
+                  }
+                },
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 2209,
+                  "error": {
+                    "message": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
+                    "stack": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:53:43",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                      "column": 43,
+                      "line": 53
+                    },
+                    "snippet": "  51 |     expect.soft(d.desc, 'meta description present').not.toBe('');\n  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n> 53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n     |                                           ^\n  54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                        "column": 43,
+                        "line": 53
+                      },
+                      "message": "Error: has an H1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n\n  51 |     expect.soft(d.desc, 'meta description present').not.toBe('');\n  52 |     expect.soft(d.robots.toLowerCase(), 'page is not noindex').not.toContain('noindex');\n> 53 |     expect.soft(d.h1.length, 'has an H1').toBeGreaterThan(0);\n     |                                           ^\n  54 |     expect.soft(d.canonical, 'canonical present').not.toBe('');\n  55 |     if (d.canonical) {\n  56 |       const canon = new URL(d.canonical);\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js:53:43"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-12-08T14:32:44.124Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(60): AppleGadgets Blog - Tech Product Insights at Your Fingertips"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: Person, ImageObject, WebSite, SearchAction, CollectionPage"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Missing og:title / og:image"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Blog-desktop-retry1/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Blog-desktop-retry1/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/seo--seo-Blog-desktop-retry1/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/seo.spec.js",
+                    "column": 43,
+                    "line": 53
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-d7c82f2fe2a8f124b391",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Product: AirTag",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(32): Apple AirTag Price in Bangladesh"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: Product, Brand, PropertyValue, Offer, UnitPriceSpecification, OnlineStore, BreadcrumbList, ListItem"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1365,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:47.074Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(32): Apple AirTag Price in Bangladesh"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: Product, Brand, PropertyValue, Offer, UnitPriceSpecification, OnlineStore, BreadcrumbList, ListItem"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-4e0c998a0a755807ca8a",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        },
+        {
+          "title": "[seo] Product: iPhone 18 Pro Max",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "info",
+                  "description": "Title(53): iPhone 18 Pro Max Price in Bangladesh | Apple Gadgets"
+                },
+                {
+                  "type": "info",
+                  "description": "Schema: Product, Brand, PropertyValue, Offer, UnitPriceSpecification, OnlineStore, BreadcrumbList, ListItem"
+                },
+                {
+                  "type": "warn",
+                  "description": "1 image(s) without alt attribute"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1297,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:48.550Z",
+                  "annotations": [
+                    {
+                      "type": "info",
+                      "description": "Title(53): iPhone 18 Pro Max Price in Bangladesh | Apple Gadgets"
+                    },
+                    {
+                      "type": "info",
+                      "description": "Schema: Product, Brand, PropertyValue, Offer, UnitPriceSpecification, OnlineStore, BreadcrumbList, ListItem"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "1 image(s) without alt attribute"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c492e88247ecdf7201f5-c1c54ef82ecae0968af6",
+          "file": "seo.spec.js",
+          "line": 7,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "smoke.spec.js",
+      "file": "smoke.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[smoke] Home loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "7330"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "1116"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                },
+                {
+                  "type": "warn",
+                  "description": "Slow load: 7330 ms"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 7803,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:10.729Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "7330"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "1116"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Slow load: 7330 ms"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "6046"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "523"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                },
+                {
+                  "type": "warn",
+                  "description": "Slow load: 6046 ms"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6692,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:45.677Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "6046"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "523"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Slow load: 6046 ms"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-cfaaa411891614b4a55d",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Mobile Phone loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2852"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "660"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3229,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:20.669Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2852"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "660"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2547"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "587"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2987,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:52.446Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2547"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "587"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-7817e2d5678b1fed8794",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Laptops loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2501"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "571"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3647,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:23.913Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2501"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "571"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "3191"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "998"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3431,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:55.451Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "3191"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "998"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-3bcd2c064e8571b8301f",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Tablet loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2452"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "566"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2772,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:27.579Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2452"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "566"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "4530"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "570"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                },
+                {
+                  "type": "warn",
+                  "description": "Slow load: 4530 ms"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5207,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:58.891Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "4530"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "570"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Slow load: 4530 ms"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-7031f70f30f5562b2c61",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Gadgets & Gears loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2961"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "640"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3299,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:30.374Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2961"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "640"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2899"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "1139"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3197,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:33:04.107Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2899"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "1139"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-7531ba267283605bbb36",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Brand: Apple loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "4031"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "609"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                },
+                {
+                  "type": "warn",
+                  "description": "Slow load: 4031 ms"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5179,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:33.682Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "4031"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "609"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Slow load: 4031 ms"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2155"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "596"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13304,
+                  "error": {
+                    "message": "Error: load time 12325 ms\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m8000\u001b[39m\nReceived:   \u001b[31m12325\u001b[39m",
+                    "stack": "Error: load time 12325 ms\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m8000\u001b[39m\nReceived:   \u001b[31m12325\u001b[39m\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js:40:46",
+                    "location": {
+                      "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js",
+                      "column": 46,
+                      "line": 40
+                    },
+                    "snippet": "  38 |     await expect(page).toHaveTitle(/\\S/);\n  39 |     await expect(page.locator('body')).not.toContainText(/Application error|Internal Server Error|404 - Page Not Found/i);\n> 40 |     expect(loadMs, `load time ${loadMs} ms`).toBeLessThan(thresholds.pageLoadMs);\n     |                                              ^\n  41 |     expect(serverErrors, 'first-party 5xx responses').toEqual([]);\n  42 |   });\n  43 | }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js",
+                        "column": 46,
+                        "line": 40
+                      },
+                      "message": "Error: load time 12325 ms\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m8000\u001b[39m\nReceived:   \u001b[31m12325\u001b[39m\n\n  38 |     await expect(page).toHaveTitle(/\\S/);\n  39 |     await expect(page.locator('body')).not.toContainText(/Application error|Internal Server Error|404 - Page Not Found/i);\n> 40 |     expect(loadMs, `load time ${loadMs} ms`).toBeLessThan(thresholds.pageLoadMs);\n     |                                              ^\n  41 |     expect(serverErrors, 'first-party 5xx responses').toEqual([]);\n  42 |   });\n  43 | }\n    at /home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js:40:46"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:33:07.310Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "12325"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "565"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Slow load: 12325 ms"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/smoke--smoke-Brand-Apple-loads-mobile/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/smoke--smoke-Brand-Apple-loads-mobile/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/runner/work/ag-site-monitor/ag-site-monitor/reports/test-artifacts/smoke--smoke-Brand-Apple-loads-mobile/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/runner/work/ag-site-monitor/ag-site-monitor/tests/smoke.spec.js",
+                    "column": 46,
+                    "line": 40
+                  }
+                },
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2482,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-12-08T14:33:21.122Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2155"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "596"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "flaky"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-f9bbccfee46bcd19fe94",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Offers loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2698"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "532"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2898,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:38.872Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2698"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "532"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "1967"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "547"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2247,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:33:23.687Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "1967"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "547"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-8b2f92c41985d8d16601",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Blog loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "5120"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "1205"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                },
+                {
+                  "type": "warn",
+                  "description": "Slow load: 5120 ms"
+                },
+                {
+                  "type": "warn",
+                  "description": "Slow TTFB: 1205 ms"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5369,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:41.777Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "5120"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "1205"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Slow load: 5120 ms"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Slow TTFB: 1205 ms"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "1873"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "1095"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2182,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:33:25.943Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "1873"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "1095"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-159a7abebb1f1eea4b21",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Product: AirTag loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2752"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "526"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2929,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:47.165Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2752"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "526"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "2060"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "569"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2300,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:33:28.137Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "2060"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "569"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-f47782eaa02b7c2e4e83",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "[smoke] Product: iPhone 18 Pro Max loads",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "4403"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "546"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                },
+                {
+                  "type": "warn",
+                  "description": "Slow load: 4403 ms"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5392,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:32:50.110Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "4403"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "546"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    },
+                    {
+                      "type": "warn",
+                      "description": "Slow load: 4403 ms"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "loadMs",
+                  "description": "1929"
+                },
+                {
+                  "type": "ttfbMs",
+                  "description": "537"
+                },
+                {
+                  "type": "status",
+                  "description": "200"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2238,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T14:33:30.445Z",
+                  "annotations": [
+                    {
+                      "type": "loadMs",
+                      "description": "1929"
+                    },
+                    {
+                      "type": "ttfbMs",
+                      "description": "537"
+                    },
+                    {
+                      "type": "status",
+                      "description": "200"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c14808d47b386fba9eb-c1e93ad2a0042dc1844b",
+          "file": "smoke.spec.js",
+          "line": 9,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T14:32:10.149Z",
+    "duration": 82575.599,
+    "expected": 35,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 1
+  }
+}
