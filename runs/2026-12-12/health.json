@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-11T19:33:08.382Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "57 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15084 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 792 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15084,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/product/wiwu-zm300-stable-metal-desktop-stand",
+        "status": 200,
+        "ms": 854
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/titan-pastel-dreams-quartz-2670sm11-womens-watch",
+        "status": 200,
+        "ms": 707
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-wwm-atg90-top-loading-washing-machine-9kg",
+        "status": 200,
+        "ms": 1046
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/msi-geforce-rtx-5050-8g-gaming-oc-graphics-card",
+        "status": 200,
+        "ms": 679
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/orpat-kitchen-gold-mixer-grinder",
+        "status": 200,
+        "ms": 1014
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-ei-140-dry-iron",
+        "status": 200,
+        "ms": 964
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/apple-tv-4k",
+        "status": 200,
+        "ms": 509
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/blitzwolf-bw-sl7-fill-lights-3-lighting-groups-flashes-live-multi-purpose-lights",
+        "status": 200,
+        "ms": 791
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-el-226-dry-iron",
+        "status": 200,
+        "ms": 737
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/philips-hd746220-coffee-maker",
+        "status": 200,
+        "ms": 714
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/teton-trcs1d-double-side-roll-rc-stunt-car",
+        "status": 200,
+        "ms": 463
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/intex-indo1200-mixer-grinder",
+        "status": 200,
+        "ms": 1169
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/vision-z20-32-inch-led-smart-optima-google-tv",
+        "status": 200,
+        "ms": 1020
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-acs-b3-kitchen-scale",
+        "status": 200,
+        "ms": 951
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oraimo-powerjet-501-85w-power-bank",
+        "status": 200,
+        "ms": 1068
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/fastrack-tick-tock-multifunction-3287sm01-mens-watch",
+        "status": 200,
+        "ms": 607
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/gazi-prc-926-smiss-kitchen-hood",
+        "status": 200,
+        "ms": 1008
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/corsair-vengeance-rgb-5600mhz-desktop-ram",
+        "status": 200,
+        "ms": 482
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/minister-mi-rcb-rice-cooker",
+        "status": 200,
+        "ms": 780
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/esr-halolock-classic-hybrid-camera-control-with-stand-case-for-iphone-16-pro-max",
+        "status": 200,
+        "ms": 826
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oscoo-md005-1tb-portable-external-ssd",
+        "status": 200,
+        "ms": 446
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/transcend-jetram-ddr4-desktop-ram",
+        "status": 200,
+        "ms": 521
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ldnio-q16-charger",
+        "status": 200,
+        "ms": 479
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/adata-su650-1tb-sata-ssd",
+        "status": 200,
+        "ms": 761
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ugreen-lp680-selfie-stick-tripod",
+        "status": 200,
+        "ms": 418
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/vision-vis-hm-002-electric-hand-mixer",
+        "status": 200,
+        "ms": 673
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/mcdodo-ca3990-usb-a-to-micro-usb-cable-1m",
+        "status": 200,
+        "ms": 431
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/sonata-volt-quartz-nt77085pp04w-watch",
+        "status": 200,
+        "ms": 508
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bose-quietcomfort-earbuds",
+        "status": 200,
+        "ms": 434
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bange-bg6621-leather-anti-theft-travel-backpack",
+        "status": 200,
+        "ms": 413
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/anank-ar-anti-reflective-lens-guard-for-iphone-17-series",
+        "status": 200,
+        "ms": 479
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-vt01d-2budf-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 480
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-palm-fast-charger-with-usb-c-cable",
+        "status": 200,
+        "ms": 891
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bwoo-bo-bw41-enc-tws-earbuds",
+        "status": 200,
+        "ms": 885
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/awei-p169k-225w-power-bank-with-cable-20000mah",
+        "status": 200,
+        "ms": 1035
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/momax-glass-pro-anti-spy-hd-glass-iphone-18-series",
+        "status": 200,
+        "ms": 504
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bange-bg22201-business-15-6-inch-laptop-backpack",
+        "status": 200,
+        "ms": 1606
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-mt-25dbl-multifunction-convection-electric-oven",
+        "status": 200,
+        "ms": 1632
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/t-wolf-x4-tri-mode-wireless-gaming-mouse",
+        "status": 200,
+        "ms": 1415
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/disnie-daf-8l-v1-version-1-air-fryer",
+        "status": 200,
+        "ms": 1266
+      }
+    ],
+    "avgMs": 792
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 57
+  }
+}
