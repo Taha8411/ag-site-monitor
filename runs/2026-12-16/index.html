@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAIL · Apple Gadgets BD daily test · 16 Dec 2026, 05:05</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16181d;--mut:#6b7280;--line:#e5e7eb;--good:#0f9d58;--ok:#c77700;--bad:#d93025}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 16px 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+h1{font-size:22px;margin:0}h2{font-size:16px;margin:0 0 10px}.muted{color:var(--mut);font-size:12px}
+.status{font-size:20px;font-weight:700;padding:8px 18px;border-radius:999px;color:#fff}
+.s-pass{background:var(--good)}.s-warn{background:var(--ok)}.s-fail{background:var(--bad)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:18px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}.tv{font-size:22px;font-weight:700}.tl{color:var(--mut);font-size:12px}
+.tile.bad .tv{color:var(--bad)}.tile.ok .tv{color:var(--ok)}.tile.good .tv{color:var(--good)}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+td.good{color:var(--good);font-weight:600}td.ok{color:var(--ok);font-weight:600}td.bad{color:var(--bad);font-weight:600}
+tr.sub td{color:var(--mut);font-size:12px;border-top:0}
+.b{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#eee}
+.b-pass{background:#e6f4ea;color:var(--good)}.b-fail{background:#fce8e6;color:var(--bad)}.b-warn,.b-flaky{background:#fef3e0;color:var(--ok)}
+pre{white-space:pre-wrap;margin:0;font-size:12px;max-height:180px;overflow:auto}.err{color:var(--bad)}.small{font-size:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:800px){.grid2{grid-template-columns:1fr}}
+a{color:#1a73e8}
+</style></head><body><div class="wrap">
+<header><div><h1>Apple Gadgets BD — Daily Site Test</h1>
+<div class="muted">https://www.applegadgetsbd.com · 16 Dec 2026, 05:05 (Dhaka) · 40 browser tests · 7 health checks · 3 Lighthouse audits</div></div>
+<div class="status s-fail">FAIL</div></header>
+
+<div class="tiles">
+<div class="tile bad"><div class="tv">37/40</div><div class="tl">Tests passed</div></div>
+<div class="tile bad"><div class="tv">3</div><div class="tl">Failures</div></div>
+<div class="tile ok"><div class="tv">9</div><div class="tl">Warnings</div></div>
+<div class="tile good"><div class="tv">2.1s</div><div class="tl">Avg page load</div></div>
+<div class="tile bad"><div class="tv">47</div><div class="tl">Home perf (mobile)</div></div>
+<div class="tile good"><div class="tv">100</div><div class="tl">Home SEO score</div></div>
+<div class="tile good"><div class="tv">0</div><div class="tl">Broken links</div></div>
+<div class="tile good"><div class="tv">53</div><div class="tl">SSL days left</div></div>
+</div>
+
+<section><h2>❌ Failures (3)</h2><table><tr><th>Test</th><th>Device</th><th>Error</th></tr>
+  <tr><td>[e2e] Search returns products</td><td>mobile</td><td><pre>Error: search box visible
+Locator: locator('input#search, input[name=&quot;search&quot;], input[type=&quot;search&quot;]').visible().first()
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found</pre></td></tr><tr><td>[seo] Offers</td><td>desktop</td><td><pre>Error: canonical present
+Expected: not &quot;&quot;</pre></td></tr><tr><td>[seo] Blog</td><td>desktop</td><td><pre>Error: has an H1
+Expected: &gt; 0
+Received:   0</pre></td></tr>
+  
+  </table><p class="muted">Screenshots, traces &amp; step logs: <a href="playwright/index.html">Playwright report</a></p></section>
+
+<section><h2>⚡ Page availability &amp; speed</h2><table><tr><th>Page</th><th>Desktop</th><th>Mobile</th><th>Load (D)</th><th>Load (M)</th><th>TTFB</th><th>HTTP</th></tr><tr><td>Home<div class="muted">/</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">3.2s</td><td class="good">2.4s</td><td>843ms</td><td>200</td></tr><tr><td>Mobile Phone<div class="muted">/category/mobile-phone</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">2.3s</td><td class="good">2.4s</td><td>493ms</td><td>200</td></tr><tr><td>Laptops<div class="muted">/category/laptops</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">1.2s</td><td class="good">2.3s</td><td>463ms</td><td>200</td></tr><tr><td>Tablet<div class="muted">/category/tablet</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">2.7s</td><td class="good">1.7s</td><td>439ms</td><td>200</td></tr><tr><td>Gadgets &amp; Gears<div class="muted">/category/gadgets-and-gears</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">2.3s</td><td class="good">1.6s</td><td>614ms</td><td>200</td></tr><tr><td>Brand: Apple<div class="muted">/brands/apple</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">3.5s</td><td class="good">1.9s</td><td>1.2s</td><td>200</td></tr><tr><td>Offers<div class="muted">/offer</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">1.8s</td><td class="good">1.7s</td><td>445ms</td><td>200</td></tr><tr><td>Blog<div class="muted">/blog</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">1.8s</td><td class="good">2.0s</td><td>880ms</td><td>200</td></tr><tr><td>Product: AirTag<div class="muted">/product/apple-airtag</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">2.1s</td><td class="good">1.5s</td><td>443ms</td><td>200</td></tr><tr><td>Product: iPhone 18 Pro Max<div class="muted">/product/iphone-18-pro-max</div></td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td>
+    <td class="good">2.2s</td><td class="good">1.7s</td><td>483ms</td><td>200</td></tr></table>
+<p class="muted">Load = browser "load" event. Green &lt; 4.0s, amber &lt; 8.0s, red = fail.</p></section>
+
+<section><h2>🛒 Customer journeys</h2><table><tr><th>Journey</th><th>Desktop</th><th>Mobile</th><th>Notes</th></tr><tr><td>Browse: category → product page</td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td><td class="muted">42 product links on category</td></tr><tr><td>Product page: title, price, buy button, images</td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td><td class="muted"></td></tr><tr><td>Search returns products</td><td><span class="b b-pass">PASS</span></td><td><span class="b b-fail">FAIL</span></td><td class="muted">Search &quot;iphone&quot; → 62 product links (https://www.applegadgetsbd.com/)</td></tr><tr><td>Cart page opens</td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td><td class="muted"></td></tr><tr><td>Header &amp; footer render</td><td><span class="b b-pass">PASS</span></td><td><span class="b b-pass">PASS</span></td><td class="muted"></td></tr></table></section>
+
+<section><h2>🚦 Lighthouse (mobile)</h2><table><tr><th>Page</th><th>Perf</th><th>A11y</th><th>Best pr.</th><th>SEO</th><th>LCP</th><th>FCP</th><th>TBT</th><th>CLS</th><th></th></tr><tr><td>/</td><td class="bad">47</td><td class="ok">82</td><td class="bad">69</td><td class="good">100</td>
+     <td>13.2s</td><td>2.4s</td><td>1.2s</td><td>0.000</td>
+     <td><a href="lighthouse/home.html">full report</a></td></tr>
+     <tr class="sub"><td colspan="10">Top fixes: Reduce unused JavaScript (~2.5s) · Reduce unused CSS (~150ms)</td></tr><tr><td>/category/mobile-phone</td><td class="ok">50</td><td class="ok">85</td><td class="bad">77</td><td class="good">100</td>
+     <td>6.7s</td><td>1.8s</td><td>1.5s</td><td>0.000</td>
+     <td><a href="lighthouse/category_mobile-phone.html">full report</a></td></tr>
+     <tr class="sub"><td colspan="10">Top fixes: Reduce unused JavaScript (~1.5s) · Reduce unused CSS (~150ms)</td></tr><tr><td>/product/apple-airtag</td><td class="ok">56</td><td class="ok">81</td><td class="bad">69</td><td class="good">100</td>
+     <td>5.4s</td><td>1.3s</td><td>1.2s</td><td>0.000</td>
+     <td><a href="lighthouse/product_apple-airtag.html">full report</a></td></tr>
+     <tr class="sub"><td colspan="10">Top fixes: Reduce unused JavaScript (~750ms)</td></tr></table>
+<p class="muted">Targets: Perf ≥ 50, A11y ≥ 80, Best practices ≥ 80, SEO ≥ 90. Good LCP &lt; 2.5s, CLS &lt; 0.1, TBT &lt; 200ms.</p></section>
+
+<section><h2>🔎 On-page SEO</h2><table><tr><th>Page</th><th>Result</th><th>Title</th><th>Issues</th></tr><tr><td>Home</td><td><span class="b b-pass">PASS</span></td><td>Smartphones, Gadgets &amp; Premium Accessories | Apple Gadgets</td>
+    <td class="small"><span class="muted">clean</span></td></tr><tr><td>Mobile Phone</td><td><span class="b b-pass">PASS</span></td><td>Latest Mobile Phone Price in Bangladesh 2026 | Apple Gadgets</td>
+    <td class="small"><span class="muted">clean</span></td></tr><tr><td>Laptops</td><td><span class="b b-pass">PASS</span></td><td>Laptop Price in Bangladesh 2026 | Latest Laptop Price</td>
+    <td class="small"><span class="muted">clean</span></td></tr><tr><td>Tablet</td><td><span class="b b-pass">PASS</span></td><td>Tablet Price in Bangladesh 2026 | Apple Gadgets</td>
+    <td class="small"><div>⚠ Meta description length 175 (aim 70–165)</div></td></tr><tr><td>Gadgets &amp; Gears</td><td><span class="b b-pass">PASS</span></td><td>Gadgets &amp; Gears Price in Bangladesh 2026 | Apple Gadgets</td>
+    <td class="small"><span class="muted">clean</span></td></tr><tr><td>Brand: Apple</td><td><span class="b b-pass">PASS</span></td><td>Apple Store in Bangladesh | Apple Gadgets</td>
+    <td class="small"><span class="muted">clean</span></td></tr><tr><td>Offers</td><td><span class="b b-fail">FAIL</span></td><td>Offer AppleGadgets</td>
+    <td class="small"><div class="err">✖ Error: canonical present</div><div>⚠ Title length 18 (aim 20–65)</div></td></tr><tr><td>Blog</td><td><span class="b b-fail">FAIL</span></td><td>AppleGadgets Blog - Tech Product Insights at Your Fingertips</td>
+    <td class="small"><div class="err">✖ Error: has an H1</div><div>⚠ Missing og:title / og:image</div></td></tr><tr><td>Product: AirTag</td><td><span class="b b-pass">PASS</span></td><td>Apple AirTag Price in Bangladesh</td>
+    <td class="small"><span class="muted">clean</span></td></tr><tr><td>Product: iPhone 18 Pro Max</td><td><span class="b b-pass">PASS</span></td><td>iPhone 18 Pro Max Price in Bangladesh | Apple Gadgets</td>
+    <td class="small"><div>⚠ 1 image(s) without alt attribute</div></td></tr></table></section>
+
+<div class="grid2">
+<section><h2>🩺 Site health</h2><table><tr><th>Check</th><th>Result</th><th>Detail</th></tr>
+<tr><td>SSL certificate</td><td><span class="b b-pass">PASS</span></td><td class="small">53 days left (Google Trust Services)</td></tr><tr><td>Redirect http://www.applegadgetsbd.com/</td><td><span class="b b-pass">PASS</span></td><td class="small">→ https://www.applegadgetsbd.com/ (200)</td></tr><tr><td>Redirect https://applegadgetsbd.com/</td><td><span class="b b-pass">PASS</span></td><td class="small">→ https://www.applegadgetsbd.com/ (200)</td></tr><tr><td>robots.txt</td><td><span class="b b-pass">PASS</span></td><td class="small">18 lines</td></tr><tr><td>Sitemap</td><td><span class="b b-pass">PASS</span></td><td class="small">8 file(s), 15354 URLs</td></tr><tr><td>Sitemap URL sample</td><td><span class="b b-pass">PASS</span></td><td class="small">40 checked, 0 broken, 0 slow, avg 542 ms</td></tr><tr><td>Internal links</td><td><span class="b b-pass">PASS</span></td><td class="small">200 checked, 0 broken</td></tr></table></section>
+<section><h2>🔗 Broken links (0)</h2>
+<p class="muted">None found 🎉</p>
+</section></div>
+
+<section><h2>📈 Trend (last 30 runs)</h2><table>
+<tr><td>Test pass rate %</td><td><svg width="220" height="40" viewBox="0 0 220 40"><polyline fill="none" stroke="#0f9d58" stroke-width="2" points="0,36 7.586206896551724,36 15.172413793103448,36 22.75862068965517,36 30.344827586206897,36 37.931034482758626,36 45.51724137931034,36 53.10344827586207,36 60.689655172413794,36 68.27586206896552,36 75.86206896551725,36 83.44827586206897,36 91.03448275862068,36 98.62068965517241,36 106.20689655172414,36 113.79310344827587,36 121.37931034482759,36 128.9655172413793,36 136.55172413793105,36 144.13793103448276,36 151.7241379310345,36 159.31034482758622,36 166.89655172413794,36 174.48275862068965,36 182.06896551724137,36 189.65517241379308,36 197.24137931034483,36 204.82758620689654,36 212.41379310344828,36 220,4"/></svg><span class="muted"> 93 (min 90, max 93)</span></td></tr>
+<tr><td>Home perf score</td><td><svg width="220" height="40" viewBox="0 0 220 40"><polyline fill="none" stroke="#1a73e8" stroke-width="2" points="0,27.272727272727273 7.586206896551724,12.727272727272727 15.172413793103448,36 22.75862068965517,9.818181818181817 30.344827586206897,18.545454545454547 37.931034482758626,21.454545454545453 45.51724137931034,15.636363636363637 53.10344827586207,27.272727272727273 60.689655172413794,4 68.27586206896552,33.09090909090909 75.86206896551725,21.454545454545453 83.44827586206897,33.09090909090909 91.03448275862068,15.636363636363637 98.62068965517241,18.545454545454547 106.20689655172414,30.18181818181818 113.79310344827587,18.545454545454547 121.37931034482759,30.18181818181818 128.9655172413793,21.454545454545453 136.55172413793105,12.727272727272727 144.13793103448276,18.545454545454547 151.7241379310345,24.363636363636363 159.31034482758622,21.454545454545453 166.89655172413794,27.272727272727273 174.48275862068965,18.545454545454547 182.06896551724137,6.90909090909091 189.65517241379308,18.545454545454547 197.24137931034483,12.727272727272727 204.82758620689654,21.454545454545453 212.41379310344828,9.818181818181817 220,9.818181818181817"/></svg><span class="muted"> 47 (min 38, max 49)</span></td></tr>
+<tr><td>Avg page load (ms)</td><td><svg width="220" height="40" viewBox="0 0 220 40"><polyline fill="none" stroke="#c77700" stroke-width="2" points="0,16.29621957534956 7.586206896551724,22.29518384256862 15.172413793103448,22.924909373381666 22.75862068965517,30.41532884515795 30.344827586206897,24.8306576903159 37.931034482758626,11.888140859658208 45.51724137931034,20.00828586224754 53.10344827586207,22.70947695494562 60.689655172413794,30.879337131020197 68.27586206896552,21.99689280165717 75.86206896551725,4 83.44827586206897,20.240290005178665 91.03448275862068,7.132055929570171 98.62068965517241,4.646297255308131 106.20689655172414,20.952874158467118 113.79310344827587,20.588296219575348 121.37931034482759,24.416364577938893 128.9655172413793,27.067840497151735 136.55172413793105,36 144.13793103448276,24.383221128948733 151.7241379310345,23.521491455204558 159.31034482758622,24.84722941481098 166.89655172413794,14.788192646297254 174.48275862068965,24.10150181253237 182.06896551724137,32.33764888658726 189.65517241379308,27.134127395132055 197.24137931034483,18.63283272915588 204.82758620689654,18.500258933195237 212.41379310344828,25.128948731227343 220,34.823407560849304"/></svg><span class="muted"> 2106 (min 2035, max 3966)</span></td></tr>
+<tr><td>Broken links</td><td><svg width="220" height="40" viewBox="0 0 220 40"><polyline fill="none" stroke="#d93025" stroke-width="2" points="0,36 7.586206896551724,36 15.172413793103448,36 22.75862068965517,36 30.344827586206897,36 37.931034482758626,36 45.51724137931034,36 53.10344827586207,36 60.689655172413794,36 68.27586206896552,36 75.86206896551725,4 83.44827586206897,20 91.03448275862068,4 98.62068965517241,36 106.20689655172414,36 113.79310344827587,36 121.37931034482759,36 128.9655172413793,36 136.55172413793105,36 144.13793103448276,36 151.7241379310345,36 159.31034482758622,36 166.89655172413794,36 174.48275862068965,36 182.06896551724137,36 189.65517241379308,36 197.24137931034483,36 204.82758620689654,36 212.41379310344828,36 220,36"/></svg><span class="muted"> 0 (min 0, max 2)</span></td></tr>
+<tr><td>Daily status</td><td><span title="15 Nov 2026, 16:54" class="b b-fail">11-15</span> <span title="16 Nov 2026, 17:17" class="b b-fail">11-16</span> <span title="17 Nov 2026, 17:52" class="b b-fail">11-17</span> <span title="18 Nov 2026, 17:43" class="b b-fail">11-18</span> <span title="19 Nov 2026, 17:47" class="b b-fail">11-19</span> <span title="20 Nov 2026, 17:45" class="b b-fail">11-20</span> <span title="21 Nov 2026, 17:02" class="b b-fail">11-21</span> <span title="22 Nov 2026, 17:24" class="b b-fail">11-22</span> <span title="23 Nov 2026, 18:40" class="b b-fail">11-23</span> <span title="24 Nov 2026, 19:44" class="b b-fail">11-24</span> <span title="25 Nov 2026, 18:55" class="b b-fail">11-25</span> <span title="26 Nov 2026, 18:33" class="b b-fail">11-26</span> <span title="27 Nov 2026, 18:19" class="b b-fail">11-27</span> <span title="28 Nov 2026, 17:46" class="b b-fail">11-28</span> <span title="29 Nov 2026, 17:58" class="b b-fail">11-29</span> <span title="30 Nov 2026, 19:39" class="b b-fail">11-30</span> <span title="2 Dec 2026, 03:04" class="b b-fail">12-01</span> <span title="3 Dec 2026, 08:15" class="b b-fail">12-03</span> <span title="4 Dec 2026, 10:18" class="b b-fail">12-04</span> <span title="5 Dec 2026, 17:58" class="b b-fail">12-05</span> <span title="6 Dec 2026, 17:54" class="b b-fail">12-06</span> <span title="7 Dec 2026, 19:23" class="b b-fail">12-07</span> <span title="8 Dec 2026, 20:36" class="b b-fail">12-08</span> <span title="9 Dec 2026, 22:43" class="b b-fail">12-09</span> <span title="11 Dec 2026, 00:10" class="b b-fail">12-10</span> <span title="12 Dec 2026, 01:34" class="b b-fail">12-11</span> <span title="13 Dec 2026, 00:12" class="b b-fail">12-12</span> <span title="13 Dec 2026, 23:41" class="b b-fail">12-13</span> <span title="15 Dec 2026, 01:13" class="b b-fail">12-14</span> <span title="16 Dec 2026, 05:05" class="b b-fail">12-15</span></td></tr>
+</table></section>
+
+<section><h2>⚠️ Warnings (9)</h2>
+<table><tr><th>Where</th><th>Detail</th></tr><tr><td class="small">[seo] Tablet (desktop)</td><td class="small">Meta description length 175 (aim 70–165)</td></tr><tr><td class="small">[seo] Offers (desktop)</td><td class="small">Title length 18 (aim 20–65)</td></tr><tr><td class="small">[seo] Blog (desktop)</td><td class="small">Missing og:title / og:image</td></tr><tr><td class="small">[seo] Product: iPhone 18 Pro Max (desktop)</td><td class="small">1 image(s) without alt attribute</td></tr><tr><td class="small">[smoke] Brand: Apple loads (desktop)</td><td class="small">Slow TTFB: 1210 ms</td></tr><tr><td class="small">Lighthouse</td><td class="small">/: performance 47 (&lt; 50)</td></tr><tr><td class="small">Lighthouse</td><td class="small">/: best-practices 69 (&lt; 80)</td></tr><tr><td class="small">Lighthouse</td><td class="small">/category/mobile-phone: best-practices 77 (&lt; 80)</td></tr><tr><td class="small">Lighthouse</td><td class="small">/product/apple-airtag: best-practices 69 (&lt; 80)</td></tr></table>
+</section>
+<p class="muted">Full browser logs, screenshots and traces: <a href="playwright/index.html">Playwright report</a> · Raw data: <a href="summary.json">summary.json</a></p>
+</div></body></html>
