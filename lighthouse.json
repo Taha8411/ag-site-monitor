@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-18T09:37:05.805Z",
+  "generatedAt": "2026-12-19T09:13:49.497Z",
   "results": [
     {
       "path": "/",
       "report": "lighthouse/home.html",
       "scores": {
-        "performance": 43,
+        "performance": 45,
         "accessibility": 82,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 7559.269779999998,
-        "FCP": 2514.1149,
-        "TBT": 2130.9999999999964,
+        "LCP": 7398.134900000003,
+        "FCP": 2499.2106,
+        "TBT": 1611.499999999999,
         "CLS": 0,
-        "SI": 3505.478654228924
+        "SI": 3382.4609701428058
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1520
+          "savingsMs": 1580
         },
         {
           "title": "Reduce unused CSS",
-          "savingsMs": 0
+          "savingsMs": 160
         }
       ]
     },
@@ -32,17 +32,17 @@
       "path": "/category/mobile-phone",
       "report": "lighthouse/category_mobile-phone.html",
       "scores": {
-        "performance": 46,
+        "performance": 48,
         "accessibility": 85,
         "best-practices": 77,
         "seo": 100
       },
       "metrics": {
-        "LCP": 7077.6872,
-        "FCP": 1823.4865999999997,
-        "TBT": 2614.994100000001,
+        "LCP": 6745.9602,
+        "FCP": 1819.7586000000001,
+        "TBT": 1968.9779500000004,
         "CLS": 0,
-        "SI": 2019.2946918125008
+        "SI": 1819.7586000000001
       },
       "topIssues": [
         {
@@ -51,7 +51,7 @@
         },
         {
           "title": "Reduce unused CSS",
-          "savingsMs": 150
+          "savingsMs": 0
         }
       ]
     },
@@ -59,17 +59,17 @@
       "path": "/product/apple-airtag",
       "report": "lighthouse/product_apple-airtag.html",
       "scores": {
-        "performance": 50,
+        "performance": 51,
         "accessibility": 81,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 5565.143500000001,
-        "FCP": 1260.0332999999998,
-        "TBT": 2030,
+        "LCP": 6244.545799999999,
+        "FCP": 1251.3113000000003,
+        "TBT": 1680.4999999999982,
         "CLS": 0,
-        "SI": 3425.3994092853563
+        "SI": 2720.183231437613
       },
       "topIssues": [
         {

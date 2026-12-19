@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-19T09:12:31.951Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "50 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15595 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 678 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15595,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-mrw-200hc-7b2vdf-mens-watch",
+        "status": 200,
+        "ms": 798
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/redmi-buds-6-active-tws-earbuds",
+        "status": 200,
+        "ms": 651
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/vgr-v-439-professional-hair-dryer",
+        "status": 200,
+        "ms": 602
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tesy-bellislimo-cloud-gcr-502722-e31-ecw-electric-water-heater",
+        "status": 200,
+        "ms": 1199
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/joyroom-s-cc100a11-100w-nylon-type-c-cable",
+        "status": 200,
+        "ms": 632
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/prestige-pt-21ek-electric-kettle-2l",
+        "status": 200,
+        "ms": 638
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/philips-hd1172-dry-iron",
+        "status": 200,
+        "ms": 809
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/orico-cbs7-desktop-cable-manager",
+        "status": 200,
+        "ms": 816
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/theragun-mini-massage-gun-3rd-gen",
+        "status": 200,
+        "ms": 883
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1067g2hliuf-6mp-colorvu-fixed-bullet-ip-camera",
+        "status": 200,
+        "ms": 824
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/philips-na11000-1000-series-air-fryer",
+        "status": 200,
+        "ms": 500
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-mt-40-dbl-rcl-convection-electric-oven",
+        "status": 200,
+        "ms": 820
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/titan-raga-viva-quartz-2685ym01-womens-watch",
+        "status": 200,
+        "ms": 777
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-1234dd-4adf-womens-watch",
+        "status": 200,
+        "ms": 841
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/titan-raga-memoirs-quartz-2752sm01-womens-watch",
+        "status": 200,
+        "ms": 488
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/zkteco-lm-2805-electromagnetic-door-lock",
+        "status": 200,
+        "ms": 1308
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/joyroom-jr-pr1-225w-super-fast-charging-power-bank",
+        "status": 200,
+        "ms": 485
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-vintage-la670wa2df-digital-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 578
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tadamall-premium-glossy-magsafe-case-for-iphone",
+        "status": 200,
+        "ms": 549
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-vt01gl-4b-womens-watch",
+        "status": 200,
+        "ms": 558
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/panasonic-nf-cc450-air-fryer",
+        "status": 200,
+        "ms": 775
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1323g0-i-2-mp-fixed-turret-network-camera",
+        "status": 200,
+        "ms": 865
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hdmi-cable-5-meter",
+        "status": 200,
+        "ms": 555
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/lenovo-ideapad-slim-3-15abr8-amd-ryzen-7-5825u-laptop",
+        "status": 200,
+        "ms": 533
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v007l-7b1udf-analog-leather-strap-womens-watch",
+        "status": 200,
+        "ms": 529
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v004d-7b2udf-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 878
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-ltp-1303sg-7avdf-womens-watch",
+        "status": 200,
+        "ms": 496
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/arctic-hunter-b00681-15-6-inch-backpack",
+        "status": 200,
+        "ms": 495
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bwoo-bo-bs96-ipx6-rgb-lights-wireless-speaker",
+        "status": 200,
+        "ms": 768
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/arctic-hunter-b00391-laptop-sports-and-travel-backpack",
+        "status": 200,
+        "ms": 472
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dahua-nvr1108hs-s3h-8-channel-nvr",
+        "status": 200,
+        "ms": 886
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/redmi-turbo-5",
+        "status": 200,
+        "ms": 470
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v004l-2budf-leather-strap-womens-watch",
+        "status": 200,
+        "ms": 491
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/wiwu-h6-thunder-wireless-speaker",
+        "status": 200,
+        "ms": 760
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/nzxt-f240-rgb-core-casing-fan",
+        "status": 200,
+        "ms": 716
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-enticer-ltp-vt01g-4b-womens-watch",
+        "status": 200,
+        "ms": 470
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dahua-dh-hac-hdw1500clqp-il-a-dome-camera",
+        "status": 200,
+        "ms": 470
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/delonghi-ec9665-m-coffee-maker",
+        "status": 200,
+        "ms": 475
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ajazz-ahm09-max-gaming-headphone",
+        "status": 200,
+        "ms": 764
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/arctic-hunter-b00675-multifunctional-adventure-backpack",
+        "status": 200,
+        "ms": 510
+      }
+    ],
+    "avgMs": 678
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 50
+  }
+}
