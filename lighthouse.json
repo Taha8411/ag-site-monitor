@@ -1,26 +1,30 @@
 {
-  "generatedAt": "2026-12-19T09:13:49.497Z",
+  "generatedAt": "2026-12-20T09:23:27.044Z",
   "results": [
     {
       "path": "/",
       "report": "lighthouse/home.html",
       "scores": {
-        "performance": 45,
+        "performance": 47,
         "accessibility": 82,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 7398.134900000003,
-        "FCP": 2499.2106,
-        "TBT": 1611.499999999999,
+        "LCP": 11627.50134,
+        "FCP": 2682.2217000000005,
+        "TBT": 865,
         "CLS": 0,
-        "SI": 3382.4609701428058
+        "SI": 5300.6423792059495
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1580
+          "savingsMs": 2530
+        },
+        {
+          "title": "Reduce initial server response time",
+          "savingsMs": 998
         },
         {
           "title": "Reduce unused CSS",
@@ -32,26 +36,22 @@
       "path": "/category/mobile-phone",
       "report": "lighthouse/category_mobile-phone.html",
       "scores": {
-        "performance": 48,
+        "performance": 51,
         "accessibility": 85,
         "best-practices": 77,
         "seo": 100
       },
       "metrics": {
-        "LCP": 6745.9602,
-        "FCP": 1819.7586000000001,
-        "TBT": 1968.9779500000004,
+        "LCP": 6719.070899999997,
+        "FCP": 1819.9589000000003,
+        "TBT": 1311.4999999999995,
         "CLS": 0,
-        "SI": 1819.7586000000001
+        "SI": 1819.9589000000003
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
           "savingsMs": 1350
-        },
-        {
-          "title": "Reduce unused CSS",
-          "savingsMs": 0
         }
       ]
     },
@@ -59,22 +59,26 @@
       "path": "/product/apple-airtag",
       "report": "lighthouse/product_apple-airtag.html",
       "scores": {
-        "performance": 51,
+        "performance": 57,
         "accessibility": 81,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 6244.545799999999,
-        "FCP": 1251.3113000000003,
-        "TBT": 1680.4999999999982,
+        "LCP": 5719.8201,
+        "FCP": 1244.4691,
+        "TBT": 980,
         "CLS": 0,
-        "SI": 2720.183231437613
+        "SI": 2821.199327800041
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
           "savingsMs": 1050
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
         }
       ]
     }
