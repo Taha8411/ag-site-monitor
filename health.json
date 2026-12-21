@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T09:22:08.749Z",
+  "generatedAt": "2026-12-21T10:32:39.684Z",
   "checks": [
     {
       "name": "SSL certificate",
       "status": "PASS",
-      "detail": "49 days left (Google Trust Services)"
+      "detail": "48 days left (Google Trust Services)"
     },
     {
       "name": "Redirect http://www.applegadgetsbd.com/",
@@ -24,12 +24,12 @@
     {
       "name": "Sitemap",
       "status": "PASS",
-      "detail": "8 file(s), 15733 URLs"
+      "detail": "8 file(s), 15864 URLs"
     },
     {
       "name": "Sitemap URL sample",
       "status": "PASS",
-      "detail": "40 checked, 0 broken, 0 slow, avg 643 ms"
+      "detail": "40 checked, 0 broken, 0 slow, avg 894 ms"
     },
     {
       "name": "Internal links",
@@ -41,214 +41,214 @@
   "sitemap": {
     "files": 8,
     "badFiles": [],
-    "totalUrls": 15733,
+    "totalUrls": 15864,
     "sample": [
       {
-        "url": "https://www.applegadgetsbd.com/product/oneplus-pad-4",
+        "url": "https://www.applegadgetsbd.com/product/uniq-lyden-ds-rfid-blocking-magnetic-wallet",
         "status": 200,
-        "ms": 531
+        "ms": 1098
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/ugreen-65555-electronics-accessories-travel-bag",
+        "url": "https://www.applegadgetsbd.com/product/myone-my-2b5g-perfume-lily-black-full-match-refrigerator",
         "status": 200,
-        "ms": 744
+        "ms": 1486
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/revenger-prism-3-120mm-argb-casing-fan",
+        "url": "https://www.applegadgetsbd.com/product/pc-power-iceberg-stealth-casing",
         "status": 200,
-        "ms": 655
+        "ms": 1422
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/anker-soundcore-liberty-5-pro-max-earbuds",
+        "url": "https://www.applegadgetsbd.com/product/bosch-dhu665cgb-cooker-hood",
         "status": 200,
-        "ms": 684
+        "ms": 1038
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/a4tech-lp15-wireless-laser-presenter",
+        "url": "https://www.applegadgetsbd.com/product/edifier-hecate-g30-ii-wired-gaming-headphone",
         "status": 200,
-        "ms": 641
+        "ms": 1377
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/amazfit-bip-6-bt-calling-smart-watch",
+        "url": "https://www.applegadgetsbd.com/product/delonghi-ecov311-bg-coffee-maker",
         "status": 200,
-        "ms": 695
+        "ms": 1060
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/gravastar-alpha65-gan-wall-charger-65w",
+        "url": "https://www.applegadgetsbd.com/product/asus-a31-atx-mid-tower-gaming-casing",
         "status": 200,
-        "ms": 545
+        "ms": 964
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/vgr-v-626-professional-2-in-1-nose-and-hair-trimmer-for-men",
+        "url": "https://www.applegadgetsbd.com/product/gree-gsh-18xfv32-fairy-split-inverter-air-conditioner",
         "status": 200,
-        "ms": 535
+        "ms": 855
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/honor-choice-earbuds-open-3",
+        "url": "https://www.applegadgetsbd.com/product/hoco-hjd23a-multifunctional-vacuum-cleaner",
         "status": 200,
-        "ms": 601
+        "ms": 854
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/ipad-air-m3-2025",
+        "url": "https://www.applegadgetsbd.com/product/pc-power-iceberg-v2-casing",
         "status": 200,
-        "ms": 600
+        "ms": 1046
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/fastrack-3099sp05-mens-watch",
+        "url": "https://www.applegadgetsbd.com/product/lexar-jumpdrive-s80-usb-3-1-pen-drive",
         "status": 200,
-        "ms": 620
+        "ms": 1054
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/pantum-m6500nw-multifunction-mono-laser-printer",
+        "url": "https://www.applegadgetsbd.com/product/kstar-memo-online-ups",
         "status": 200,
-        "ms": 584
+        "ms": 1068
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/panasonic-mx-ac210s-2-jars-mixer-grinder",
+        "url": "https://www.applegadgetsbd.com/product/smart-sek-ic353r-infrared-cooker",
         "status": 200,
-        "ms": 488
+        "ms": 1094
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/msi-thin-15-b13uc-core-i5-13th-gen-rtx-3050-fhd-gaming-laptop",
+        "url": "https://www.applegadgetsbd.com/product/apacer-ah356-pen-drive",
         "status": 200,
-        "ms": 606
+        "ms": 494
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/wiwu-alpha-4-in-1-usb-c-hub-t5-pro",
+        "url": "https://www.applegadgetsbd.com/product/bosch-sms50e92gc-dishwasher",
         "status": 200,
-        "ms": 604
+        "ms": 526
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/logitech-b100-mouse",
+        "url": "https://www.applegadgetsbd.com/product/gazi-tg-213s-smiss-gas-stove",
         "status": 200,
-        "ms": 586
+        "ms": 1135
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/oppo-find-x10",
+        "url": "https://www.applegadgetsbd.com/product/zeblaze-ares-3-plus-bt-calling-smart-watch",
         "status": 200,
-        "ms": 590
+        "ms": 1092
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/tp-link-vigi-c540v-4mp-full-color-dual-lens-ip-ptz-camera",
+        "url": "https://www.applegadgetsbd.com/product/jiayou-melody-7-sports-wireless-headphone",
         "status": 200,
-        "ms": 601
+        "ms": 798
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/soundpeats-pop-clip-2-open-ear-clip-on-earbuds",
+        "url": "https://www.applegadgetsbd.com/product/panasonic-dh-3up1ms-jet-pump-water-heater",
         "status": 200,
-        "ms": 501
+        "ms": 1026
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/thunderobot-g50-8k-gamepad",
+        "url": "https://www.applegadgetsbd.com/product/realview-rv215gw-100hz-full-hd-22-ips-monitor",
         "status": 200,
-        "ms": 493
+        "ms": 1024
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/jbl-tune-beam-2-tws-earbuds",
+        "url": "https://www.applegadgetsbd.com/product/wintech-pro-box-v2-casing",
         "status": 200,
-        "ms": 542
+        "ms": 876
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/oraimo-ohp-317-boompop-lite-enc-wireless-headphone",
+        "url": "https://www.applegadgetsbd.com/product/awei-pa-100-fast-charging-power-bank",
         "status": 200,
-        "ms": 597
+        "ms": 936
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/vgr-v-611-3-in-1-professional-shaver-for-women",
+        "url": "https://www.applegadgetsbd.com/product/deepcool-ds9-thermal-paste",
         "status": 200,
-        "ms": 601
+        "ms": 971
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/xiaomi-mijia-n1-mdcl003cm-induction-cooker",
+        "url": "https://www.applegadgetsbd.com/product/viewsonic-vp3481a-curved-monitor",
         "status": 200,
-        "ms": 633
+        "ms": 548
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/jiayou-tune-8-anc-tws-earbuds",
+        "url": "https://www.applegadgetsbd.com/product/deepcool-ch360-gaming-casing",
         "status": 200,
-        "ms": 520
+        "ms": 975
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/momax-if15-ultra-freeze-portable-icy-cooling-fan",
+        "url": "https://www.applegadgetsbd.com/product/zhiyun-five-ray-fr100c-professional-light-stick-combo",
         "status": 200,
-        "ms": 1002
+        "ms": 805
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/dahua-ipc-hfw2449m-s-b-pro-network-camera",
+        "url": "https://www.applegadgetsbd.com/product/rizco-bhs-vintage-705-stainless-steel-gas-burner",
         "status": 200,
-        "ms": 953
+        "ms": 778
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/huawei-watch-fit-5-smartwatch",
+        "url": "https://www.applegadgetsbd.com/product/asus-prime-b760-plus-d4-atx-motherboard",
         "status": 200,
-        "ms": 942
+        "ms": 420
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/asus-rog-swift-pg27aqdm-gaming-monitor",
+        "url": "https://www.applegadgetsbd.com/product/logitech-z607-speaker",
         "status": 200,
-        "ms": 953
+        "ms": 802
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1363g2-liu-6mp-smart-hybrid-light-fixed-turret-ip-camera",
+        "url": "https://www.applegadgetsbd.com/product/a4tech-hs-30-dual-port-headphone",
         "status": 200,
-        "ms": 953
+        "ms": 717
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/galaxy-f70e",
+        "url": "https://www.applegadgetsbd.com/product/msi-mag-274qpf-e20-gaming-monitor",
         "status": 200,
-        "ms": 929
+        "ms": 485
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/cooler-master-masterliquid-240-atmos-argb-liquid-cooler",
+        "url": "https://www.applegadgetsbd.com/product/ecoflow-110w-portable-solar-panel",
         "status": 200,
-        "ms": 613
+        "ms": 848
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/oscoo-on900-512gb-ssd",
+        "url": "https://www.applegadgetsbd.com/product/micropack-k-310w-wireless-keyboard",
         "status": 200,
-        "ms": 542
+        "ms": 875
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2ce17d0t-lfs-2mp-smart-hybrid-light-audio-fixed-bullet-camera",
+        "url": "https://www.applegadgetsbd.com/product/zeblaze-btalk-3-gps-smart-watch",
         "status": 200,
-        "ms": 587
+        "ms": 856
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/aecooly-halo-04-pe02-portable-handheld-fan",
+        "url": "https://www.applegadgetsbd.com/product/vision-db001-dual-burner-infrared-and-induction-cooker",
         "status": 200,
-        "ms": 527
+        "ms": 1031
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/vention-bawbg-audio-cable",
+        "url": "https://www.applegadgetsbd.com/product/movas-snap-fold-for-iphone-duo",
         "status": 200,
-        "ms": 590
+        "ms": 713
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/boya-omicu-24ghz-wireless-typec-microphone",
+        "url": "https://www.applegadgetsbd.com/product/miyako-digital-touch-control-panel-air-fryer-9l",
         "status": 200,
-        "ms": 572
+        "ms": 711
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/sharp-r92ao-st-v-microwave-oven",
+        "url": "https://www.applegadgetsbd.com/product/gazi-gst-240h-gas-stove",
         "status": 200,
-        "ms": 568
+        "ms": 733
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/jbl-tune-buds-true-wireless-earbuds",
+        "url": "https://www.applegadgetsbd.com/product/power-pac-850va-ups",
         "status": 200,
-        "ms": 590
+        "ms": 754
       },
       {
-        "url": "https://www.applegadgetsbd.com/product/tefal-ey5018-2-in-1-classic-grill-and-air-fryer",
+        "url": "https://www.applegadgetsbd.com/product/onikuma-dm01-tri-mode-wireless-gaming-mouse",
         "status": 200,
-        "ms": 590
+        "ms": 410
       }
     ],
-    "avgMs": 643
+    "avgMs": 894
   },
   "ssl": {
     "issuer": "Google Trust Services",
     "validTo": "Feb  7 15:23:07 2027 GMT",
-    "daysLeft": 49
+    "daysLeft": 48
   }
 }
