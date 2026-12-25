@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-25T10:30:00.927Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "44 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15922 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 578 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15922,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/product/titan-lagan-2656wm01-womens-watch",
+        "status": 200,
+        "ms": 613
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/veikk-paper-a2-graphics-drawing-tablet",
+        "status": 200,
+        "ms": 685
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-sm-826-3-in-1-sandwich-grill-and-waffle-maker",
+        "status": 200,
+        "ms": 706
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/mili-tag-duo-smart-finder",
+        "status": 200,
+        "ms": 719
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/samsung-dw60m5070fw-freestanding-dishwasher",
+        "status": 200,
+        "ms": 732
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/haier-es50h-ck3-bd-horizontal-electric-water-heater-50l",
+        "status": 200,
+        "ms": 740
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oppo-a6-pro-5g-official",
+        "status": 200,
+        "ms": 539
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-ultrajoy-series-6-port-hub",
+        "status": 200,
+        "ms": 622
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xiaomi-maf12-mijia-s1-smart-air-fryer",
+        "status": 200,
+        "ms": 657
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/panasonic-ku24zky-air-conditioner",
+        "status": 200,
+        "ms": 685
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/nova-lq501-electric-room-heater-2000w",
+        "status": 200,
+        "ms": 673
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-w35-pro-max-wireless-headphone",
+        "status": 200,
+        "ms": 712
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tesy-bellislimo-cloud-gcr-302712-e31-ecw-electric-water-heater",
+        "status": 200,
+        "ms": 608
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/rfl-glossy-electric-geyser-90l",
+        "status": 200,
+        "ms": 540
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/jbl-tune-buds-2-tws-earbuds",
+        "status": 200,
+        "ms": 529
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-cafule-series-metal-data-cable-usb-to-ip-2m",
+        "status": 200,
+        "ms": 581
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/samsung-55q7f-qled-4k-vision-ai-smart-tv",
+        "status": 200,
+        "ms": 604
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xiaomi-viomi-vxnf01-mini-portable-heater",
+        "status": 200,
+        "ms": 574
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bwoo-bo-cda165-20w-fast-charger-adapter",
+        "status": 200,
+        "ms": 531
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/arctic-alpine-17-co-cpu-cooler",
+        "status": 200,
+        "ms": 551
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-type-c-male-to-35-male-digital-audio-cable-m01",
+        "status": 200,
+        "ms": 567
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/unimax-uni-849-cosmo-mixer-grinder",
+        "status": 200,
+        "ms": 625
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/redmi-note-14-pro-plus-5g",
+        "status": 200,
+        "ms": 569
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bwoo-bo-p76-20w-magsafe-qi-wireless-power-bank-10000mah",
+        "status": 200,
+        "ms": 608
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/awei-p10k-225w-power-bank-10000mah",
+        "status": 200,
+        "ms": 795
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-hm-6605-cx-egg-beater-hand-mixer",
+        "status": 200,
+        "ms": 512
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/sharp-kf-df80rt-k2-double-basket-air-fryer",
+        "status": 200,
+        "ms": 498
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/midea-d30-15a6-30-liter",
+        "status": 200,
+        "ms": 527
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xigmatek-en48364-connect-pro-360-arctic-argb-liquid-cpu-cooler",
+        "status": 200,
+        "ms": 576
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/panasonic-nn-st34nb-solo-microwave-oven",
+        "status": 200,
+        "ms": 568
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-af-618-digital-air-fryer",
+        "status": 200,
+        "ms": 611
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/portable-handheld-foldable-mini-turbo-fan",
+        "status": 200,
+        "ms": 569
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/evo-smart-flip-case-for-galaxy-tab",
+        "status": 200,
+        "ms": 401
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kemei-km-809a-rechargeable-electric-trimmer",
+        "status": 200,
+        "ms": 532
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/motorola-moto-a10e",
+        "status": 200,
+        "ms": 539
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kemei-km-3024-4-in-1-shaver-for-women",
+        "status": 200,
+        "ms": 326
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1367g2h-liu-ip-camera",
+        "status": 200,
+        "ms": 497
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xiaomi-mi-classic-business-backpack-2",
+        "status": 200,
+        "ms": 521
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/orico-pwc2uu3-3-ports-usb-a-to-usb3-hub",
+        "status": 200,
+        "ms": 328
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/wiwu-wi-fs016-portable-cooling-fan",
+        "status": 200,
+        "ms": 364
+      }
+    ],
+    "avgMs": 578
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 44
+  }
+}
