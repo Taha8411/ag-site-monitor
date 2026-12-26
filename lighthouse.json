@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-25T10:31:20.277Z",
+  "generatedAt": "2026-12-26T09:58:36.814Z",
   "results": [
     {
       "path": "/",
       "report": "lighthouse/home.html",
       "scores": {
-        "performance": 43,
+        "performance": 44,
         "accessibility": 82,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 12857.787075000007,
-        "FCP": 2538.9577,
-        "TBT": 1449.2560950000006,
+        "LCP": 12643.006539999998,
+        "FCP": 2561.6566000000003,
+        "TBT": 1230,
         "CLS": 0,
-        "SI": 4583.648988752708
+        "SI": 5192.2828420760015
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 2310
+          "savingsMs": 2140
         },
         {
           "title": "Reduce initial server response time",
-          "savingsMs": 980
+          "savingsMs": 975
         },
         {
           "title": "Reduce unused CSS",
@@ -42,11 +42,11 @@
         "seo": 100
       },
       "metrics": {
-        "LCP": 6742.405900000001,
-        "FCP": 1820.2747,
-        "TBT": 1687.9856500000033,
+        "LCP": 6762.673100000001,
+        "FCP": 1824.6251,
+        "TBT": 1895.4985000000001,
         "CLS": 0,
-        "SI": 4016.9535609450445
+        "SI": 3723.855911974727
       },
       "topIssues": [
         {
@@ -59,22 +59,26 @@
       "path": "/product/apple-airtag",
       "report": "lighthouse/product_apple-airtag.html",
       "scores": {
-        "performance": 49,
+        "performance": 51,
         "accessibility": 81,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 8318.1058,
-        "FCP": 1244.3589000000002,
-        "TBT": 1536,
+        "LCP": 6013.6858,
+        "FCP": 1248.6858,
+        "TBT": 1697.5,
         "CLS": 0,
-        "SI": 2850.2013520099035
+        "SI": 2720.7137038078768
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1950
+          "savingsMs": 1050
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
         }
       ]
     }
