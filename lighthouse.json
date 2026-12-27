@@ -1,34 +1,30 @@
 {
-  "generatedAt": "2026-12-26T09:58:36.814Z",
+  "generatedAt": "2026-12-27T10:18:01.365Z",
   "results": [
     {
       "path": "/",
       "report": "lighthouse/home.html",
       "scores": {
-        "performance": 44,
+        "performance": 49,
         "accessibility": 82,
         "best-practices": 69,
         "seo": 100
       },
       "metrics": {
-        "LCP": 12643.006539999998,
-        "FCP": 2561.6566000000003,
-        "TBT": 1230,
+        "LCP": 7304.953999999999,
+        "FCP": 2546.83,
+        "TBT": 1053.999999999999,
         "CLS": 0,
-        "SI": 5192.2828420760015
+        "SI": 3307.8704417323224
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 2140
-        },
-        {
-          "title": "Reduce initial server response time",
-          "savingsMs": 975
+          "savingsMs": 1500
         },
         {
           "title": "Reduce unused CSS",
-          "savingsMs": 0
+          "savingsMs": 150
         }
       ]
     },
@@ -36,22 +32,26 @@
       "path": "/category/mobile-phone",
       "report": "lighthouse/category_mobile-phone.html",
       "scores": {
-        "performance": 47,
+        "performance": 50,
         "accessibility": 85,
         "best-practices": 77,
         "seo": 100
       },
       "metrics": {
-        "LCP": 6762.673100000001,
-        "FCP": 1824.6251,
-        "TBT": 1895.4985000000001,
+        "LCP": 7015.264299999999,
+        "FCP": 1812.0704999999996,
+        "TBT": 1262.9857499999962,
         "CLS": 0,
-        "SI": 3723.855911974727
+        "SI": 3610.7025623924137
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
           "savingsMs": 1350
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
         }
       ]
     },
@@ -65,16 +65,16 @@
         "seo": 100
       },
       "metrics": {
-        "LCP": 6013.6858,
-        "FCP": 1248.6858,
-        "TBT": 1697.5,
+        "LCP": 7387.3750249999985,
+        "FCP": 1240.0976,
+        "TBT": 1184.5,
         "CLS": 0,
-        "SI": 2720.7137038078768
+        "SI": 3158.2416403453317
       },
       "topIssues": [
         {
           "title": "Reduce unused JavaScript",
-          "savingsMs": 1050
+          "savingsMs": 1350
         },
         {
           "title": "Reduce unused CSS",

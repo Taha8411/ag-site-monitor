@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-27T10:16:39.002Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "42 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15966 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 677 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15966,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/product/rfl-renessa-electric-geyser-10-l",
+        "status": 200,
+        "ms": 674
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ocypus-iota-a62-dual-tower-air-cpu-cooler",
+        "status": 200,
+        "ms": 733
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/skullcandy-dime-3-true-wireless-earbuds",
+        "status": 200,
+        "ms": 707
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/unimax-ugs-252gdb-double-burner-gas-stove",
+        "status": 200,
+        "ms": 1162
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/arctic-hunter-b00381-invisible-anti-theft-laptop-travel-business-backpack",
+        "status": 200,
+        "ms": 688
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/deepcool-u-pal-laptop-cooler",
+        "status": 200,
+        "ms": 723
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/panasonic-mx-ac560-5-jar-mixer-grinder",
+        "status": 200,
+        "ms": 646
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-e415mr-7cdf-analog-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 897
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hp-omnibook-3-intel-core-ultra-5-225u-laptop",
+        "status": 200,
+        "ms": 617
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/aitc-kingsman-innovator-ddr4-16gb-desktop-ram",
+        "status": 200,
+        "ms": 624
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/imou-ranger-rc-ipc-gk2cp-3c0wr-wifi-camera",
+        "status": 200,
+        "ms": 1071
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kenwood-scm70-000ss-rice-cooker",
+        "status": 200,
+        "ms": 536
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/benq-gw2291-monitor",
+        "status": 200,
+        "ms": 619
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-1274d-1adf-womens-watch",
+        "status": 200,
+        "ms": 555
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/lenovo-x5t-3mp-pan-and-tilt-wifi-camera-with-built-in-microphone",
+        "status": 200,
+        "ms": 633
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2cd1343g2-liu-4mp-smart-hybrid-light-fixed-turret-network-camera",
+        "status": 200,
+        "ms": 837
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-gm109-smooth-series-active-universal-capacitive-pen",
+        "status": 200,
+        "ms": 535
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-mrc-512-yld-rice-cooker",
+        "status": 200,
+        "ms": 545
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/levelo-leather-flip-case-for-xiaomi",
+        "status": 200,
+        "ms": 562
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v007l-9eudf-analog-leather-strap-womens-watch",
+        "status": 200,
+        "ms": 567
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2ce70df0t-pfs-2mp-colorvu-audio-indoor-fixed-turret-camera",
+        "status": 200,
+        "ms": 543
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ipad-air-m2-2024-11inch",
+        "status": 200,
+        "ms": 521
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/geepas-gfl5577-rechargeable-led-flashlight",
+        "status": 200,
+        "ms": 611
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kent-maxima-mixer-grinder",
+        "status": 200,
+        "ms": 609
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/imou-aov-pt-b7ed-5m1tea-eufsp14-5mp-4g-plus-wifi-solar-camera",
+        "status": 200,
+        "ms": 751
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/esr-digital-pencil",
+        "status": 200,
+        "ms": 634
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/marshall-uxbridge-google-voice-bluetooth-smart-speaker",
+        "status": 200,
+        "ms": 630
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/vgr-v-629-professional-nose-and-hair-trimmer",
+        "status": 200,
+        "ms": 524
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/acefast-j15-4-in-1-usb-c-to-usb-hubs",
+        "status": 200,
+        "ms": 944
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-enticer-mtp-b100rl-1ev-mens-watch",
+        "status": 200,
+        "ms": 598
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/coteetci-3-in-1-smart-pencil",
+        "status": 200,
+        "ms": 643
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/sharge-icemag-3-qi2-25w-wireless-power-bank",
+        "status": 200,
+        "ms": 671
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-1234dd-5adf-womens-watch",
+        "status": 200,
+        "ms": 875
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v009d-1eudf-analog-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 661
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-bipow-digital-display-power-bank",
+        "status": 200,
+        "ms": 873
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/jbl-reflect-flow-pro-tws-earbuds",
+        "status": 200,
+        "ms": 551
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/panasonic-sr-ga721-rice-cooker",
+        "status": 200,
+        "ms": 547
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-type-c-to-mechanical-eye-6-in-1-smart-hub",
+        "status": 200,
+        "ms": 900
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/sony-plus-sp43sdv-43-inch-double-glass-voice-control-smart-android-led-tv",
+        "status": 200,
+        "ms": 542
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kemei-km-458-hair-straightener",
+        "status": 200,
+        "ms": 526
+      }
+    ],
+    "avgMs": 677
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 42
+  }
+}
