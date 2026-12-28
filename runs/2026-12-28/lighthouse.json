@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-12-28T11:29:36.020Z",
+  "results": [
+    {
+      "path": "/",
+      "report": "lighthouse/home.html",
+      "scores": {
+        "performance": 43,
+        "accessibility": 82,
+        "best-practices": 69,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 10456.520999999999,
+        "FCP": 2390.628,
+        "TBT": 2014.0489999999972,
+        "CLS": 0,
+        "SI": 3882.5056633261643
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1870
+        },
+        {
+          "title": "Reduce initial server response time",
+          "savingsMs": 725
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 0
+        }
+      ]
+    },
+    {
+      "path": "/category/mobile-phone",
+      "report": "lighthouse/category_mobile-phone.html",
+      "scores": {
+        "performance": 47,
+        "accessibility": 85,
+        "best-practices": 77,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 6776.8223,
+        "FCP": 1822.8095000000003,
+        "TBT": 2596.499999999999,
+        "CLS": 0,
+        "SI": 1822.8095000000003
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1350
+        }
+      ]
+    },
+    {
+      "path": "/product/apple-airtag",
+      "report": "lighthouse/product_apple-airtag.html",
+      "scores": {
+        "performance": 49,
+        "accessibility": 81,
+        "best-practices": 69,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 5494.3978,
+        "FCP": 1262.1470000000002,
+        "TBT": 2008.5,
+        "CLS": 0,
+        "SI": 4697.467096234151
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1050
+        },
+        {
+          "title": "Reduce initial server response time",
+          "savingsMs": 817
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-28T11:28:16.608Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "41 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15974 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 766 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15974,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/product/biostar-h310mhp-motherboard",
+        "status": 200,
+        "ms": 444
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/harman-kardon-luna-wireless-speaker",
+        "status": 200,
+        "ms": 1173
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-mjk-806-hc-electric-kettle",
+        "status": 200,
+        "ms": 1062
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/pc-power-sunset-desk-mat-mouse-pad",
+        "status": 200,
+        "ms": 825
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/usams-sj754-72w-3-in-1-usb-c-cable-with-apple-watch-wireless-charger",
+        "status": 200,
+        "ms": 1023
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xp-pen-artist-pro-16tp-15-6-inch-multi-touch-4k-graphics-drawing-tablet",
+        "status": 200,
+        "ms": 946
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/deepcool-cg560-argb-gaming-casing",
+        "status": 200,
+        "ms": 950
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/deepcool-cl6600-gaming-casing",
+        "status": 200,
+        "ms": 809
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-mt-22rc-multi-electric-toaster-oven",
+        "status": 200,
+        "ms": 659
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/panasonic-mx-ac300h-mixer-grinder",
+        "status": 200,
+        "ms": 740
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/joyroom-sa25-braided-lightning-cable",
+        "status": 200,
+        "ms": 811
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/galaxy-a26-5g",
+        "status": 200,
+        "ms": 413
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/iphone-16-pro",
+        "status": 200,
+        "ms": 428
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/philips-viva-collection-hr374011-hand-mixer",
+        "status": 200,
+        "ms": 812
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xigmatek-liquid-killer-x-240-arctic-liquid-cpu-cooler",
+        "status": 200,
+        "ms": 419
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/acefast-c31-04-usb-a-to-usb-c-6a-fast-charging-cable",
+        "status": 200,
+        "ms": 789
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/pantum-m7100dw-multifunction-mono-laser-printer",
+        "status": 200,
+        "ms": 723
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/jbl-partybox-stage-320-wireless-speaker",
+        "status": 200,
+        "ms": 722
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/lexar-jumpdrive-dual-drive-d400-usb-32-type-c-pen-drive",
+        "status": 200,
+        "ms": 516
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/uniview-ipc2222er5-dupf40-c-2mp-fixed-bullet-network-camera",
+        "status": 200,
+        "ms": 681
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-w117-battle-gaming-headphone",
+        "status": 200,
+        "ms": 494
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/galaxy-a16-5g-official",
+        "status": 200,
+        "ms": 522
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/mili-milock-tsa-luggage-lock-with-built-in-mitag-apple-tracker",
+        "status": 200,
+        "ms": 755
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kiam-h-66-infrared-cooker",
+        "status": 200,
+        "ms": 906
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/cougar-mx600-air-pro-gaming-casing",
+        "status": 200,
+        "ms": 864
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/netis-nc63-ac1200-wireless-dual-band-gigabit-router",
+        "status": 200,
+        "ms": 742
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/apple-mac-mini-m6-12-core-cpu-12-core-gpu",
+        "status": 200,
+        "ms": 819
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/unimax-uinf-2305-infared-cooker",
+        "status": 200,
+        "ms": 947
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oraimo-ohp-317-boompop-lite-enc-wireless-headphone",
+        "status": 200,
+        "ms": 435
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/westinghouse-wkafbm01-digital-air-fryer",
+        "status": 200,
+        "ms": 853
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v004l-1audf-leather-strap-womens-watch",
+        "status": 200,
+        "ms": 764
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/unimax-uinf-2307-infared-cooker",
+        "status": 200,
+        "ms": 887
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/smart-sel-24b24k-basic-hd-led-tv",
+        "status": 200,
+        "ms": 911
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bwoo-bo-bs88-portable-bluetooth-speaker",
+        "status": 200,
+        "ms": 875
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xiaomi-sound-2-max-bluetooth-speaker",
+        "status": 200,
+        "ms": 827
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xiaomi-smart-camera-c400",
+        "status": 200,
+        "ms": 663
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ezviz-cs-h8c-pro-3mp-2k-pan-and-tilt-wi-fi-ip-camera",
+        "status": 200,
+        "ms": 744
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/orpat-heavy-duty-mixer-grinder-blender-juicer-kitchen-helper",
+        "status": 200,
+        "ms": 772
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/edifier-x3-pro-earbuds",
+        "status": 200,
+        "ms": 955
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/pitaka-edge-case-with-aaron-button-for-galaxy-s26-ultra",
+        "status": 200,
+        "ms": 973
+      }
+    ],
+    "avgMs": 766
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 41
+  }
+}
