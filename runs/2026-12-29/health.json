@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-29T10:58:00.737Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "40 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15983 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 922 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15983,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/product/the-cat-paws-21-inch-6-rib-handbag-style-umbrella",
+        "status": 200,
+        "ms": 825
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hp-pro-tower-290-g9-intel-core-i3-13100-brand-pc",
+        "status": 200,
+        "ms": 896
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/asus-p309-tuf-gaming-m3-gen-ii-gaming-mouse",
+        "status": 200,
+        "ms": 1066
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/zkteco-k40-terminal-machine",
+        "status": 200,
+        "ms": 999
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kingston-nv3-1tb-ssd",
+        "status": 200,
+        "ms": 1084
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v007l-7e1udf-analog-leather-strap-womens-watch",
+        "status": 200,
+        "ms": 1488
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/team-mp44-1tb-pcie-gen4-nvme-ssd",
+        "status": 200,
+        "ms": 1121
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v009d-2eudf-analog-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 824
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/onten-otn-uc966-multiport-hub-ssd-enclosure",
+        "status": 200,
+        "ms": 803
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tesy-cc-2008-e05r-oil-filled-radiators-series-cc-room-heater",
+        "status": 200,
+        "ms": 527
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/team-elite-desktop-ram",
+        "status": 200,
+        "ms": 878
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/silicon-power-xpower-zenith-16gb-rgb-ddr4-desktop-ram",
+        "status": 200,
+        "ms": 804
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/haier-hrf-622icg-side-by-side-no-frost-refrigerator",
+        "status": 200,
+        "ms": 1015
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/thermal-grizzly-tg-thermal-pads",
+        "status": 200,
+        "ms": 869
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-wrc-gloria-deluxe-rice-cooker-2-2-l",
+        "status": 200,
+        "ms": 1117
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/nzxt-f140-rgb-duo-casing-fan",
+        "status": 200,
+        "ms": 910
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/awei-pa-167-smart-led-display-fast-charging-powerbank",
+        "status": 200,
+        "ms": 1307
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/thermalright-tp-1000-w-full-modular-power-supply",
+        "status": 200,
+        "ms": 946
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/titan-raga-showstopper-quartz-95273qm01-womens-watch",
+        "status": 200,
+        "ms": 866
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kingston-datatraveler-exodia-64gb-pen-drive",
+        "status": 200,
+        "ms": 958
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/panasonic-ni-22awt-dry-iron",
+        "status": 200,
+        "ms": 1012
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-magma-w32g5l-32-inch-hd-google-tv",
+        "status": 200,
+        "ms": 949
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/sapphire-nitro-amd-radeon-rx-gaming-graphics-card",
+        "status": 200,
+        "ms": 1004
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/team-t-force-vulcan-z-red-desktop-gaming-ram",
+        "status": 200,
+        "ms": 997
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/revenger-rm24-wired-optical-mouse",
+        "status": 200,
+        "ms": 907
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/haier-hrf-622ibg-frost-refrigerator",
+        "status": 200,
+        "ms": 826
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/microlab-m300bt-bluetooth-speaker",
+        "status": 200,
+        "ms": 1021
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/thermal-grizzly-phasesheet-ptm-thermal-pad",
+        "status": 200,
+        "ms": 1703
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/dji-osmo-action-6-standard-combo-camera",
+        "status": 200,
+        "ms": 606
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-wwm-atg90-top-loading-washing-machine-9kg",
+        "status": 200,
+        "ms": 907
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/team-t-force-g70-pro-aluminum-heatsink-ssd",
+        "status": 200,
+        "ms": 1033
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/haier-hsu-19uvcool-inv-pro-dc-inverter-air-conditioner",
+        "status": 200,
+        "ms": 845
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xundd-x66-tws-earbuds",
+        "status": 200,
+        "ms": 626
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/thermal-grizzly-thermal-paste",
+        "status": 200,
+        "ms": 616
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/thermal-grizzly-aeronaut-thermal-paste",
+        "status": 200,
+        "ms": 758
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/jedel-kb-1000-wired-mini-keyboard",
+        "status": 200,
+        "ms": 579
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/chigo-cs-70c3a-bd-non-inverter-air-conditioner",
+        "status": 200,
+        "ms": 804
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/eksa-e7000-fenrir-gaming-headphone",
+        "status": 200,
+        "ms": 793
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/gree-gs-24xcoa5-cosmo-air-conditioner",
+        "status": 200,
+        "ms": 988
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/honor-x9d-5g",
+        "status": 200,
+        "ms": 622
+      }
+    ],
+    "avgMs": 922
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 40
+  }
+}
