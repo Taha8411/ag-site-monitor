@@ -1,0 +1,260 @@
+{
+  "generatedAt": "2026-12-30T10:44:43.078Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "39 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15988 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 671 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "FAIL",
+      "detail": "200 checked, 1 broken"
+    }
+  ],
+  "brokenLinks": [
+    {
+      "url": "https://www.applegadgetsbd.com/offer/best-deals-on-power-banks",
+      "status": 404,
+      "foundOn": "/"
+    }
+  ],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15988,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/blog/category/tech-tutorials/",
+        "status": 200,
+        "ms": 976
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/konka-xq80-3012-top-loading-washing-machine",
+        "status": 200,
+        "ms": 738
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/galaxy-f36-5g",
+        "status": 200,
+        "ms": 726
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/bwoo-bo-x315c-l-1m-type-c-cable",
+        "status": 200,
+        "ms": 687
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/realme-c85-pro-official",
+        "status": 200,
+        "ms": 656
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/delonghi-ec9455m-coffee-maker",
+        "status": 200,
+        "ms": 703
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-minimalist-series-20w-type-c-to-ip-fast-charging-data-cable",
+        "status": 200,
+        "ms": 580
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/team-vulcan-z-desktop-ram",
+        "status": 200,
+        "ms": 624
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-m105-sharp-wired-gaming-earphone",
+        "status": 200,
+        "ms": 683
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ugreen-lightning-to-35mm-headset-adapter",
+        "status": 200,
+        "ms": 675
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/arctic-hunter-b00465-waterproof-oxford-material-travel-laptop-backpack",
+        "status": 200,
+        "ms": 1335
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/casio-standard-ltp-v009d-4eudf-analog-stainless-steel-womens-watch",
+        "status": 200,
+        "ms": 509
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/thermalright-assassin-king-120-se-argb-air-cpu-cooler",
+        "status": 200,
+        "ms": 603
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/yesido-c251-car-phone-holder",
+        "status": 200,
+        "ms": 553
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-wfd-1e0-gdeh-xx-refrigerator",
+        "status": 200,
+        "ms": 607
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/pc-power-pcmu3600-mini-ups-for-wi-fi-router",
+        "status": 200,
+        "ms": 1216
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/samsung-rt37k5532utd3-refrigerator",
+        "status": 200,
+        "ms": 631
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hikvision-ds-2ce12df0t-mfs-bullet-camera",
+        "status": 200,
+        "ms": 584
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kemei-km-807-hair-clipper-and-beard-trimmer-for-men",
+        "status": 200,
+        "ms": 587
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/fastrack-stunners-6152sm06-analog-womens-watch",
+        "status": 200,
+        "ms": 561
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/lumina-royal-curved-handle-anti-uv-floral-umbrella",
+        "status": 200,
+        "ms": 558
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hotpoint-special-floor-type-geyser",
+        "status": 200,
+        "ms": 570
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/oraimo-watch-nova-2-lite-smart-watch",
+        "status": 200,
+        "ms": 552
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tesy-compact-gcu-1515-l52-rc-under-sink-electric-water-heater",
+        "status": 200,
+        "ms": 559
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/wiwu-master-anti-theft-fingerprint-lock-cross-body-bag",
+        "status": 200,
+        "ms": 508
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/intel-12th-gen-core-i9-12900k-processor",
+        "status": 200,
+        "ms": 668
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/philips-bg1025-body-groomer",
+        "status": 200,
+        "ms": 665
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xiaomi-mi-mini-portable-android-smart-laser-projector-2-global-english-version",
+        "status": 200,
+        "ms": 638
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/fastrack-stunners-x-quartz-68044wl01-womens-watch",
+        "status": 200,
+        "ms": 564
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xiaomi-mi-c500-dual-smart-camera",
+        "status": 200,
+        "ms": 538
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-ei-317-iron",
+        "status": 200,
+        "ms": 504
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/gigabyte-aorus-waterforce-x-ii-360-ice-liquid-cpu-cooler",
+        "status": 200,
+        "ms": 1139
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/miyako-hm-6605-cx-egg-beater-hand-mixer",
+        "status": 200,
+        "ms": 671
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/braun-kf1100bk-coffee-maker",
+        "status": 200,
+        "ms": 672
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ugreen-80906-multifunction-phone-clip-stand",
+        "status": 200,
+        "ms": 679
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/walton-wfd-1b6-gdeh-xx-refrigerator",
+        "status": 200,
+        "ms": 687
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-e91j-smart-anti-lost-device-keychain",
+        "status": 200,
+        "ms": 681
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/haier-hmw-m2001bbd-microwave-oven",
+        "status": 200,
+        "ms": 551
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/wiwu-armor-ultra-fgg-202-case-for-iphone",
+        "status": 200,
+        "ms": 630
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/belkin-boost-charge-compact-usb-c-wall-charger",
+        "status": 200,
+        "ms": 583
+      }
+    ],
+    "avgMs": 671
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 39
+  }
+}
