@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-31T10:53:27.632Z",
+  "checks": [
+    {
+      "name": "SSL certificate",
+      "status": "PASS",
+      "detail": "38 days left (Google Trust Services)"
+    },
+    {
+      "name": "Redirect http://www.applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "Redirect https://applegadgetsbd.com/",
+      "status": "PASS",
+      "detail": "→ https://www.applegadgetsbd.com/ (200)"
+    },
+    {
+      "name": "robots.txt",
+      "status": "PASS",
+      "detail": "18 lines"
+    },
+    {
+      "name": "Sitemap",
+      "status": "PASS",
+      "detail": "8 file(s), 15998 URLs"
+    },
+    {
+      "name": "Sitemap URL sample",
+      "status": "PASS",
+      "detail": "40 checked, 0 broken, 0 slow, avg 843 ms"
+    },
+    {
+      "name": "Internal links",
+      "status": "PASS",
+      "detail": "200 checked, 0 broken"
+    }
+  ],
+  "brokenLinks": [],
+  "sitemap": {
+    "files": 8,
+    "badFiles": [],
+    "totalUrls": 15998,
+    "sample": [
+      {
+        "url": "https://www.applegadgetsbd.com/product/coteetci-notebook-handle-liner-bag",
+        "status": 200,
+        "ms": 942
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xundd-xdpb-028-22-5w-3-in-1-magnetic-wireless-power-bank-with-stand",
+        "status": 200,
+        "ms": 764
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/team-t-force-delta-rgb-gaming-desktop-ram",
+        "status": 200,
+        "ms": 662
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/titan-raga-viva-quartz-2621wm01-womens-watch",
+        "status": 200,
+        "ms": 666
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/redmi-note-17-4g",
+        "status": 200,
+        "ms": 681
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/anker-soundcore-c30i-open-ear-earbuds",
+        "status": 200,
+        "ms": 634
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/anker-pencil-capacitive-stylus-pen-a7139",
+        "status": 200,
+        "ms": 680
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/awei-cl-229c-100w-fast-charging-data-cable",
+        "status": 200,
+        "ms": 667
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/viewsonic-vg2781-4k-27-inch-hdr400-monitor",
+        "status": 200,
+        "ms": 683
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/galaxy-s26-plus",
+        "status": 200,
+        "ms": 693
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/msi-z890-gaming-wifi6e-lga-1851-atx-motherboard",
+        "status": 200,
+        "ms": 603
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/regent-cl30awfm-classic-geyser-30l",
+        "status": 200,
+        "ms": 515
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/a4tech-bloody-j95s-usb-extra-fire-high-precise-rgb-gaming-mouse",
+        "status": 200,
+        "ms": 556
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ajazz-ak820-pro-mechanical-keyboard",
+        "status": 200,
+        "ms": 686
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/gazi-smiss-tg-202-double-burner-gas-stove",
+        "status": 200,
+        "ms": 668
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/honor-pad-x8a-official",
+        "status": 200,
+        "ms": 574
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/kemei-km-458-hair-straightener",
+        "status": 200,
+        "ms": 695
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/regent-lux-40lv-luxury-geyser-40l",
+        "status": 200,
+        "ms": 655
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/ldnio-ds-114uc-4-in-1-usb-hubs",
+        "status": 200,
+        "ms": 834
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/lenovo-ideapad-slim-3-14arp10-laptop",
+        "status": 200,
+        "ms": 569
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/wiwu-stand-zm-201",
+        "status": 200,
+        "ms": 577
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/xundd-xdpb-029-pd-20w-magnetic-power-bank",
+        "status": 200,
+        "ms": 578
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/sony-plus-sp85sfvg1y-85-inch-frameless-voice-control-4k-google-qled-tv",
+        "status": 200,
+        "ms": 589
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/smart-ser-250cs-glass-door-deep-freezer",
+        "status": 200,
+        "ms": 599
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/logitech-mk295-mouse-combo",
+        "status": 200,
+        "ms": 539
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/tadamall-premium-matte-magsafe-case-for-iphone",
+        "status": 200,
+        "ms": 652
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/baseus-smart-eye-series-rechargeable-folding-reading-desk-lamp-dgzg-02",
+        "status": 200,
+        "ms": 699
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/aukey-pb-y63-spark-mega-fast-charging-power-bank",
+        "status": 200,
+        "ms": 1910
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/pc-power-pgc4in1-gaming-combo",
+        "status": 200,
+        "ms": 1955
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/joyroom-jr-w030-20w-magnetic-power-bank-with-ring-holder",
+        "status": 200,
+        "ms": 1942
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/a4tech-g3-280n-wireless-mouse",
+        "status": 200,
+        "ms": 1886
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/joyroom-jr-pbf05-pro-portable-power-bank",
+        "status": 200,
+        "ms": 1726
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/sharge-icemag-3-qi2-25w-wireless-power-bank",
+        "status": 200,
+        "ms": 1675
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/samsung-rt42cb668822ss-refrigerator",
+        "status": 200,
+        "ms": 748
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/a4tech-fb12-fstyler-dual-mode-bluetooth-and-2-4ghz-wireless-mouse",
+        "status": 200,
+        "ms": 755
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/boya-by-m1s-universal-lavalier-microphone",
+        "status": 200,
+        "ms": 782
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/vention-ctfbf-3a-nylon-braided-cable",
+        "status": 200,
+        "ms": 679
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/geepas-gfl51092-rechargeable-led-torchlight",
+        "status": 200,
+        "ms": 662
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/hoco-e94-wireless-anti-lost-device",
+        "status": 200,
+        "ms": 693
+      },
+      {
+        "url": "https://www.applegadgetsbd.com/product/minister-m-306-el-purple-lotus-refrigerator",
+        "status": 200,
+        "ms": 627
+      }
+    ],
+    "avgMs": 843
+  },
+  "ssl": {
+    "issuer": "Google Trust Services",
+    "validTo": "Feb  7 15:23:07 2027 GMT",
+    "daysLeft": 38
+  }
+}

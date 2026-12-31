@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-12-31T10:54:58.980Z",
+  "results": [
+    {
+      "path": "/",
+      "report": "lighthouse/home.html",
+      "scores": {
+        "performance": 46,
+        "accessibility": 83,
+        "best-practices": 69,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 6867.970420000001,
+        "FCP": 2568.9091,
+        "TBT": 1564.6088400000008,
+        "CLS": 0,
+        "SI": 3603.510043585487
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1540
+        },
+        {
+          "title": "Reduce unused CSS",
+          "savingsMs": 150
+        }
+      ]
+    },
+    {
+      "path": "/category/mobile-phone",
+      "report": "lighthouse/category_mobile-phone.html",
+      "scores": {
+        "performance": 47,
+        "accessibility": 85,
+        "best-practices": 77,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 6434.2325999999985,
+        "FCP": 1816.1696,
+        "TBT": 2006.5000000000005,
+        "CLS": 0,
+        "SI": 3189.7535112649953
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1350
+        }
+      ]
+    },
+    {
+      "path": "/product/apple-airtag",
+      "report": "lighthouse/product_apple-airtag.html",
+      "scores": {
+        "performance": 53,
+        "accessibility": 81,
+        "best-practices": 69,
+        "seo": 100
+      },
+      "metrics": {
+        "LCP": 5490.484850000001,
+        "FCP": 1240.2882,
+        "TBT": 1553.5,
+        "CLS": 0,
+        "SI": 2872.8722778606143
+      },
+      "topIssues": [
+        {
+          "title": "Reduce unused JavaScript",
+          "savingsMs": 1050
+        }
+      ]
+    }
+  ]
+}
